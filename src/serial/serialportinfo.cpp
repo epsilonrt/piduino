@@ -79,9 +79,17 @@ namespace Piduino {
   }
 
   // ---------------------------------------------------------------------------
+  // libudev returns NULL for a missing value, e.g. when the device disappears
+  // while it is being enumerated: std::string must never be built from NULL.
+  std::string SerialPort::Info::Private::toString (const char * value) {
+
+    return value ? std::string (value) : std::string();
+  }
+
+  // ---------------------------------------------------------------------------
   uint16_t SerialPort::Info::Private::identifier (const char * value, bool & hasIdentifier) {
     int id = 0;
-    std::string str (value);
+    std::string str = toString (value);
 
     try {
 
@@ -268,29 +276,39 @@ namespace Piduino {
                 udev, udev_list_entry_get_name (dev_list_entry));
 
         if (!dev) {
-          break;
+          // the device may have disappeared since the scan: skip it
+          continue;
         }
 
         parent = udev_device_get_parent (dev);
         if (parent) {
           const char * path = udev_device_get_devnode (dev);
 
-          if (Private::isValidSerialPort (path)) {
+          if (path && Private::isValidSerialPort (path)) {
+            // the driver is read after the port was opened: a parent without
+            // driver means the port is being removed, it is not kept
+            const char * driver = udev_device_get_driver (parent);
+
+            if (!driver) {
+              udev_device_unref (dev);
+              continue;
+            }
+
             Private * p = new Private();
 
-            p->path.assign (path);
-            p->name.assign (udev_device_get_sysname (dev));
-            p->driver.assign (udev_device_get_driver (parent));
+            p->path = Private::toString (path);
+            p->name = Private::toString (udev_device_get_sysname (dev));
+            p->driver = Private::toString (driver);
 
             if ( (p->driver.compare ("serial8250") == 0) && Private::isValid8250Device (path))  {
 
-              p->description.assign (udev_device_get_property_value (dev, "ID_MODEL"));
+              p->description = Private::toString (udev_device_get_property_value (dev, "ID_MODEL"));
               std::replace (p->description.begin(), p->description.end(), '_', ' ');
 
-              p->manufacturer.assign (udev_device_get_property_value (dev, "ID_VENDOR"));
+              p->manufacturer = Private::toString (udev_device_get_property_value (dev, "ID_VENDOR"));
               std::replace (p->manufacturer.begin(), p->manufacturer.end(), '_', ' ');
 
-              p->serialNumber.assign (udev_device_get_property_value (dev, "ID_SERIAL_SHORT"));
+              p->serialNumber = Private::toString (udev_device_get_property_value (dev, "ID_SERIAL_SHORT"));
               p->vendorIdentifier = Private::identifier (udev_device_get_property_value (dev, "ID_VENDOR_ID"), p->hasVendorIdentifier);
               p->productIdentifier = Private::identifier (udev_device_get_property_value (dev, "ID_MODEL_ID"), p->hasProductIdentifier);
             }
@@ -298,7 +316,10 @@ namespace Piduino {
             ports.push_back (*p);
           }
         }
+        // the parent belongs to dev and must not be released separately
+        udev_device_unref (dev);
       }
+      udev_enumerate_unref (enumerate);
       udev_unref (udev);
     }
 

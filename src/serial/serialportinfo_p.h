@@ -28,6 +28,7 @@ namespace Piduino {
       static bool isValidSerialPort (const char * path);
       static bool isValid8250Device (const char * path);
       static uint16_t identifier (const char * value, bool & hasIdentifier);
+      static std::string toString (const char * value);
       static std::string portIdToSystemLocation (int portId);
 
       std::string path;
