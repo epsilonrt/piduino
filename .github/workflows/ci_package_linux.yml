@@ -20,7 +20,8 @@ concurrency:
 jobs:
   # Build the Debian packages (one per CPack component) in a Debian bookworm container.
   # Both architectures run natively on a GitHub-hosted arm64 runner (armhf as a 32-bit
-  # container, no emulation); "linux32" makes uname report armv7l as on a 32-bit Pi.
+  # container, no emulation); "linux32" makes uname report a 32-bit ARM machine as on a
+  # 32-bit Pi (QEMU is used instead on the runners that do not run 32-bit ARM natively).
   package-linux:
     name: package-linux (${{ matrix.arch }})
     runs-on: ${{ matrix.runner }}
@@ -90,7 +91,12 @@ jobs:
       env:
         ARCH: ${{ matrix.arch }}
         PREFIX: ${{ matrix.prefix }}
-      run: docker run --rm -v "$GITHUB_WORKSPACE:/workspace" "piduino-build-$ARCH:latest" $PREFIX sh -c 'git config --global --add safe.directory /workspace && cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr && cmake --build build --parallel 4 && cd build && cpack -G DEB'
+        NATIVE: ${{ steps.arm32.outputs.native }}
+      # linux32 needs a CPU that runs 32-bit ARM natively: it fails under QEMU, which is
+      # left to report the machine itself (uname -m is shown to check it)
+      run: |
+        if [ "$NATIVE" = "false" ]; then PREFIX=""; fi
+        docker run --rm -v "$GITHUB_WORKSPACE:/workspace" "piduino-build-$ARCH:latest" $PREFIX sh -c 'uname -m && git config --global --add safe.directory /workspace && cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr && cmake --build build --parallel 4 && cd build && cpack -G DEB'
 
     - name: Check packages
       id: pkg

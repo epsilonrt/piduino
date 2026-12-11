@@ -22,7 +22,8 @@ jobs:
   # The build runs in a Debian bookworm container (same base as Raspberry Pi OS):
   # - arm64 runs natively on a GitHub-hosted arm64 runner,
   # - armhf also runs natively on the same arm64 runner (32-bit containers, no emulation);
-  #   "linux32" makes uname report armv7l as on a 32-bit Pi.
+  #   "linux32" makes uname report a 32-bit ARM machine as on a 32-bit Pi
+  #   (QEMU is used instead on the runners that do not run 32-bit ARM natively).
   build-linux:
     name: build-linux (${{ matrix.arch }}, ${{ matrix.build_type }})
     runs-on: ${{ matrix.runner }}
@@ -88,8 +89,13 @@ jobs:
       env:
         ARCH: ${{ matrix.arch }}
         PREFIX: ${{ matrix.prefix }}
+        NATIVE: ${{ steps.arm32.outputs.native }}
         BUILD_TYPE: ${{ matrix.build_type }}
-      run: docker run --rm -v "$GITHUB_WORKSPACE:/workspace" -e BUILD_TYPE "piduino-build-$ARCH:latest" $PREFIX sh -c 'git config --global --add safe.directory /workspace && cmake -S . -B build -DCMAKE_BUILD_TYPE="$BUILD_TYPE" && cmake --build build --parallel 4'
+      # linux32 needs a CPU that runs 32-bit ARM natively: it fails under QEMU, which is
+      # left to report the machine itself (uname -m is shown to check it)
+      run: |
+        if [ "$NATIVE" = "false" ]; then PREFIX=""; fi
+        docker run --rm -v "$GITHUB_WORKSPACE:/workspace" -e BUILD_TYPE "piduino-build-$ARCH:latest" $PREFIX sh -c 'uname -m && git config --global --add safe.directory /workspace && cmake -S . -B build -DCMAKE_BUILD_TYPE="$BUILD_TYPE" && cmake --build build --parallel 4'
 
     # The unit tests are only built in Debug. All of them need a real Pi board and are
     # labelled "hardware" in tests/CMakeLists.txt: they are compiled here but not run.
@@ -98,4 +104,9 @@ jobs:
       env:
         ARCH: ${{ matrix.arch }}
         PREFIX: ${{ matrix.prefix }}
-      run: docker run --rm -v "$GITHUB_WORKSPACE:/workspace" "piduino-build-$ARCH:latest" $PREFIX sh -c 'ctest --test-dir build -N -L hardware && ctest --test-dir build -LE hardware --no-tests=ignore --output-on-failure'
+        NATIVE: ${{ steps.arm32.outputs.native }}
+      # linux32 needs a CPU that runs 32-bit ARM natively: it fails under QEMU, which is
+      # left to report the machine itself (uname -m is shown to check it)
+      run: |
+        if [ "$NATIVE" = "false" ]; then PREFIX=""; fi
+        docker run --rm -v "$GITHUB_WORKSPACE:/workspace" "piduino-build-$ARCH:latest" $PREFIX sh -c 'uname -m && ctest --test-dir build -N -L hardware && ctest --test-dir build -LE hardware --no-tests=ignore --output-on-failure'
