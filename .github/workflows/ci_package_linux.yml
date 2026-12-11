@@ -20,7 +20,8 @@ concurrency:
 jobs:
   # Build the Debian packages (one per CPack component) in a Debian bookworm container.
   # Both architectures run natively on a GitHub-hosted arm64 runner (armhf as a 32-bit
-  # container, no emulation); "linux32" makes uname report armv7l as on a 32-bit Pi.
+  # container, no emulation); "linux32" makes uname report a 32-bit ARM machine as on a
+  # 32-bit Pi (QEMU is used instead on the runners that do not run 32-bit ARM natively).
   package-linux:
     name: package-linux (${{ matrix.arch }})
     runs-on: ${{ matrix.runner }}
@@ -48,6 +49,30 @@ jobs:
     - name: Fetch annotated tags
       run: git fetch --force --tags origin
 
+    # The ubuntu-24.04-arm runners do not all run 32-bit ARM code natively: on some
+    # of them, the armhf container fails with "exec /bin/sh: exec format error".
+    # The CPU is shown to identify them, and QEMU is only installed on those runners,
+    # so that the other ones keep running armhf natively (much faster).
+    - name: Show the CPU of the runner
+      run: lscpu
+
+    - name: Check that 32-bit ARM code runs natively
+      id: arm32
+      if: matrix.arch == 'armhf'
+      run: |
+        if docker run --rm --platform linux/arm/v7 busybox true; then
+          echo "native=true" >> "$GITHUB_OUTPUT"
+        else
+          echo "32-bit ARM code does not run natively on this runner, QEMU is used"
+          echo "native=false" >> "$GITHUB_OUTPUT"
+        fi
+
+    - name: Set up QEMU
+      if: matrix.arch == 'armhf' && steps.arm32.outputs.native != 'true'
+      uses: docker/setup-qemu-action@v3
+      with:
+        platforms: arm
+
     - name: Set up Docker Buildx
       uses: docker/setup-buildx-action@v3
 
@@ -66,7 +91,12 @@ jobs:
       env:
         ARCH: ${{ matrix.arch }}
         PREFIX: ${{ matrix.prefix }}
-      run: docker run --rm -v "$GITHUB_WORKSPACE:/workspace" "piduino-build-$ARCH:latest" $PREFIX sh -c 'git config --global --add safe.directory /workspace && cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr && cmake --build build --parallel 4 && cd build && cpack -G DEB'
+        NATIVE: ${{ steps.arm32.outputs.native }}
+      # linux32 needs a CPU that runs 32-bit ARM natively: it fails under QEMU, which is
+      # left to report the machine itself (uname -m is shown to check it)
+      run: |
+        if [ "$NATIVE" = "false" ]; then PREFIX=""; fi
+        docker run --rm -v "$GITHUB_WORKSPACE:/workspace" "piduino-build-$ARCH:latest" $PREFIX sh -c 'uname -m && git config --global --add safe.directory /workspace && cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr && cmake --build build --parallel 4 && cd build && cpack -G DEB'
 
     - name: Check packages
       id: pkg
