@@ -1,0 +1,7 @@
+<map id="Piduino::SpiDev::Info::busPath" name="Piduino::SpiDev::Info::busPath">
+<area shape="rect" id="Node000001" title="Chemin système correspondant à un bus." alt="" coords="5,24,161,68"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_spi_dev.html#a0136ed0847a348ef613c3a8fa1339774" title="Informations sur le bus." alt="" coords="221,5,374,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,34,207,30,202,31,161,39"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_spi_dev_1_1_info.html#a450689d1dc7f84258d4c6ddca28af0a1" title=" " alt="" coords="209,57,386,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="161,52,196,59,191,59,161,58"/>
+</map>

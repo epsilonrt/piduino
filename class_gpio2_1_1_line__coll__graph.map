@@ -1,26 +1,26 @@
 <map id="Gpio2::Line" name="Gpio2::Line">
-<area shape="rect" id="Node000001" title="Represents a GPIO line and provides methods to interact with it." alt="" coords="182,803,305,1068"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="161,657,325,737"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="246,738,246,786,241,786,241,738"/>
-<area shape="rect" id="Node000003" href="$class_gpio2_1_1_chip.html" title="Represents a GPIO chip and provides methods to interact with it." alt="" coords="102,292,230,577"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="211,577,230,640,224,642,206,578"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="119,135,197,200"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="162,200,164,276,159,276,156,200"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="91,5,222,85"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="160,99,160,134,155,134,155,99"/>
-<area shape="rect" id="Node000006" href="$struct_gpio2_1_1_chip_info.html" title="Information about a certain GPIO chip." alt="" coords="235,135,350,200"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="288,201,278,235,263,269,244,294,241,299,236,296,240,290,258,267,273,233,283,199"/>
-<area shape="rect" id="Node000007" href="$classgpiochip__info.html" title=" " alt="" coords="246,13,347,78"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="298,92,296,135,291,134,292,92"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="5,135,36,200"/>
-<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="27,200,49,363,68,469,93,577,118,659,151,739,177,797,173,800,146,741,113,661,87,578,63,470,44,363,21,201"/>
-<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="35,199,64,267,96,322,91,325,60,269,30,201"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="254,402,403,467"/>
-<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="317,481,259,658,254,656,312,480"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="395,135,417,200"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="399,201,345,387,340,386,394,199"/>
-<area shape="rect" id="Node000011" href="$struct_gpio2_1_1_line_request.html" title="Information about a request for GPIO lines." alt="" coords="405,655,545,740"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="436,742,318,862,314,858,432,738"/>
-<area shape="rect" id="Node000012" href="$classgpio__v2__line__request.html" title=" " alt="" coords="427,402,579,467"/>
-<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="501,481,482,655,477,654,496,481"/>
+<area shape="rect" id="Node000001" title="Represents a GPIO line and provides methods to interact with it." alt="" coords="185,915,306,1211"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="166,750,326,839"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="247,837,248,899,243,898,245,842"/>
+<area shape="rect" id="Node000003" href="$class_gpio2_1_1_chip.html" title="Represents a GPIO chip and provides methods to interact with it." alt="" coords="110,334,236,652"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="212,649,234,733,228,733,211,654"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="131,144,206,216"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="169,213,173,317,168,317,169,219"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="103,5,231,95"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="168,107,171,144,165,144,168,112"/>
+<area shape="rect" id="Node000006" href="$struct_gpio2_1_1_chip_info.html" title="Information about a certain GPIO chip." alt="" coords="246,144,357,216"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="299,214,292,263,273,311,262,324,249,336,247,338,243,336,245,332,258,320,269,309,287,261,298,219"/>
+<area shape="rect" id="Node000007" href="$classgpiochip__info.html" title=" " alt="" coords="256,14,353,86"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="304,98,305,145,300,144,303,104"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="5,144,33,216"/>
+<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="21,213,34,310,55,462,75,581,105,696,156,841,182,905,176,905,151,843,100,698,70,582,50,463,29,310,22,219"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="29,213,46,260,66,309,103,380,98,381,61,311,41,262,29,219"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="260,457,405,529"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="321,541,272,724,264,751,259,749,267,723,319,546"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="411,144,430,216"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="414,214,394,311,353,442,348,440,389,309,413,219"/>
+<area shape="rect" id="Node000011" href="$struct_gpio2_1_1_line_request.html" title="Information about a request for GPIO lines." alt="" coords="407,747,544,842"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="438,840,319,980,316,977,434,843"/>
+<area shape="rect" id="Node000012" href="$classgpio__v2__line__request.html" title=" " alt="" coords="429,457,578,529"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="500,541,482,749,477,747,497,546"/>
 </map>

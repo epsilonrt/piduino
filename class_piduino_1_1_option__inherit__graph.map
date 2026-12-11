@@ -1,12 +1,12 @@
 <map id="Piduino::Option" name="Piduino::Option">
-<area shape="rect" id="Node000001" title="Abstract Base class for Options." alt="" coords="45,5,161,371"/>
-<area shape="rect" id="Node000002" href="$class_piduino_1_1_value.html" title=" " alt="" coords="5,908,169,1333"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,385,94,908,88,908,97,385"/>
-<area shape="rect" id="Node000004" href="$class_piduino_1_1_value.html" title="Value option with optional default value." alt="" coords="125,420,279,845"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="149,384,157,419,152,420,144,385"/>
-<area shape="rect" id="Node000003" href="$class_piduino_1_1_switch.html" title="Value option without value." alt="" coords="19,1383,156,1508"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="90,1347,90,1382,85,1382,85,1347"/>
-<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="152,859,140,908,135,907,146,858"/>
-<area shape="rect" id="Node000005" href="$class_piduino_1_1_implicit.html" title="Value option with implicit default value." alt="" coords="194,1068,351,1173"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="237,859,268,1067,263,1068,232,859"/>
+<area shape="rect" id="Node000001" title="Abstract Base class for Options." alt="" coords="45,5,159,413"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_value.html" title=" " alt="" coords="5,1009,166,1528"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,425,92,1010,87,1009,98,430"/>
+<area shape="rect" id="Node000004" href="$class_piduino_1_1_value.html" title="Value option with optional default value." alt="" coords="124,462,274,936"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="145,425,155,462,149,462,145,430"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_switch.html" title="Value option without value." alt="" coords="18,1578,154,1717"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="87,1541,88,1579,83,1578,85,1546"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="148,954,140,1010,135,1009,149,948"/>
+<area shape="rect" id="Node000005" href="$class_piduino_1_1_implicit.html" title="Value option with implicit default value." alt="" coords="190,1210,344,1327"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="230,948,263,1211,258,1211,228,953"/>
 </map>

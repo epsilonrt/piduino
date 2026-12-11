@@ -1,9 +1,9 @@
 var hierarchy =
 [
     [ "Piduino::_Setpriority", "struct_piduino_1_1___setpriority.html", null ],
-    [ "std::_Unique_if< T >", "structstd_1_1___unique__if.html", null ],
-    [ "std::_Unique_if< T[]>", "structstd_1_1___unique__if_3_01_t_0f_0e_4.html", null ],
-    [ "std::_Unique_if< T[N]>", "structstd_1_1___unique__if_3_01_t_0f_n_0e_4.html", null ],
+    [ "std::_Unique_if&lt; T &gt;", "structstd_1_1___unique__if.html", null ],
+    [ "std::_Unique_if&lt; T[]&gt;", "structstd_1_1___unique__if_3_01_t_0f_0e_4.html", null ],
+    [ "std::_Unique_if&lt; T[N]&gt;", "structstd_1_1___unique__if_3_01_t_0f_n_0e_4.html", null ],
     [ "Piduino::System::ArmbianInfo", "class_piduino_1_1_system_1_1_armbian_info.html", null ],
     [ "Piduino::System::ArmCore", "class_piduino_1_1_system_1_1_arm_core.html", null ],
     [ "Piduino::Database::Board", "class_piduino_1_1_database_1_1_board.html", null ],
@@ -29,8 +29,7 @@ var hierarchy =
     [ "Piduino::Database::Board::Family", "class_piduino_1_1_database_1_1_board_1_1_family.html", null ],
     [ "Piduino::SoC::Family", "class_piduino_1_1_so_c_1_1_family.html", null ],
     [ "Piduino::Fifo", "class_piduino_1_1_fifo.html", null ],
-    [ "Piduino::Flags< EnumType, Underlying >", "class_piduino_1_1_flags.html", null ],
-    [ "Piduino::Flags< OptionFlag >", "class_piduino_1_1_flags.html", null ],
+    [ "Piduino::Flags&lt; EnumType, Underlying &gt;", "class_piduino_1_1_flags.html", null ],
     [ "Piduino::Gpio", "class_piduino_1_1_gpio.html", null ],
     [ "gpio_v2_line_attribute", "classgpio__v2__line__attribute.html", [
       [ "Gpio2::LineAttribute", "struct_gpio2_1_1_line_attribute.html", null ]
@@ -131,7 +130,7 @@ var hierarchy =
     ] ],
     [ "Piduino::System", "class_piduino_1_1_system.html", null ],
     [ "Piduino::TerminalNotifier", "class_piduino_1_1_terminal_notifier.html", null ],
-    [ "Piduino::ThreadSafeBuffer< T >", "class_piduino_1_1_thread_safe_buffer.html", null ],
+    [ "Piduino::ThreadSafeBuffer&lt; T &gt;", "class_piduino_1_1_thread_safe_buffer.html", null ],
     [ "Piduino::SpiDev::Transfer", "class_piduino_1_1_spi_dev_1_1_transfer.html", null ],
-    [ "Piduino::TSQueue< T >", "class_piduino_1_1_t_s_queue.html", null ]
+    [ "Piduino::TSQueue&lt; T &gt;", "class_piduino_1_1_t_s_queue.html", null ]
 ];

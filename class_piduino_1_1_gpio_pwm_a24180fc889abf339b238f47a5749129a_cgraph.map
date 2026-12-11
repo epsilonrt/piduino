@@ -1,0 +1,7 @@
+<map id="Piduino::GpioPwm::GpioPwm" name="Piduino::GpioPwm::GpioPwm">
+<area shape="rect" id="Node000001" title="Constructs a GpioPwm object for the specified pin, with optional range and frequency." alt="" coords="5,36,215,64"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_gpio_pwm.html#a098e96f9287340666e9c9b453915af8e" title="Returns a constant reference to the associated Pin object." alt="" coords="263,5,430,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,34,250,31,244,33,216,39"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_converter.html#a75cab305429d276dd56db116032ea661" title="Gets the digital range of the converter." alt="" coords="276,57,417,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="215,60,263,68,258,69,215,66"/>
+</map>

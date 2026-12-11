@@ -1,0 +1,7 @@
+<map id="Piduino::SocPwm::SocPwm" name="Piduino::SocPwm::SocPwm">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,201,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_soc_pwm.html#aa3342d6343414cbfafad8c68e018869a" title=" " alt="" coords="249,5,444,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,17,236,19,231,19,201,22"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_soc_pwm.html#aebb810b332dfe33b73bf4e485030c4c3" title=" " alt="" coords="492,5,652,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="444,17,479,19,474,19,444,22"/>
+</map>

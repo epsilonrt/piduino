@@ -1,0 +1,11 @@
+<map id="Piduino::Option::operator=" name="Piduino::Option::operator=">
+<area shape="rect" id="Node000001" title="default assignement operator" alt="" coords="5,57,200,85"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_option.html#a867db5e83adb316fe02d4eebae9a1a86" title="Option implementation /////////////////////////////////." alt="" coords="248,57,419,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,69,235,71,230,72,200,74"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_option.html#a4927039be497b971d6edd9bb9f20f2cf" title=" " alt="" coords="470,5,670,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="399,54,486,37,491,36,400,59"/>
+<area shape="rect" id="Node000004" href="$class_piduino_1_1_option.html#ac2b6e9eb118e9a75e73267a42e9a00fb" title=" " alt="" coords="470,57,670,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="419,69,456,71,451,71,419,74"/>
+<area shape="rect" id="Node000005" href="$class_piduino_1_1_option.html#ab22dbaed323681161ba522433fd05e25" title=" " alt="" coords="467,109,672,137"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="400,83,491,105,486,105,399,88"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="Piduino::SpiDev::setMode" name="Piduino::SpiDev::setMode">
+<area shape="rect" id="Node000001" title="Modification du mode de fonctionnement Les valeurs généralement utilisées sont SPI_MODE_0,..." alt="" coords="5,5,192,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_spi_dev.html#ab8d9551071f9667a6f703541f12b3107" title="Mode de fonctionnement cf setMode()." alt="" coords="240,5,407,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,17,227,19,221,19,192,22"/>
+</map>

@@ -4,7 +4,7 @@ var class_piduino_1_1_spi_dev =
     [ "Info", "class_piduino_1_1_spi_dev_1_1_info.html", "class_piduino_1_1_spi_dev_1_1_info" ],
     [ "Settings", "class_piduino_1_1_spi_dev_1_1_settings.html", "class_piduino_1_1_spi_dev_1_1_settings" ],
     [ "Transfer", "class_piduino_1_1_spi_dev_1_1_transfer.html", "class_piduino_1_1_spi_dev_1_1_transfer" ],
-    [ "OpenMode", "class_piduino_1_1_spi_dev.html#a60c9a272f283ded80ed7fddfb31756b9", null ],
+    [ "OpenMode", "class_piduino_1_1_spi_dev.html#ac8641b1b9c742d358c5807e314dd91e1", null ],
     [ "OpenModeFlag", "class_piduino_1_1_spi_dev.html#a0293f2e9db1a34f7ac9e8e36f6782bb3", [
       [ "NotOpen", "class_piduino_1_1_spi_dev.html#a0293f2e9db1a34f7ac9e8e36f6782bb3a177a3d461e976f7cf7b11c8b00f0552e", null ],
       [ "Append", "class_piduino_1_1_spi_dev.html#a0293f2e9db1a34f7ac9e8e36f6782bb3ae2d84b66f44e847b145a21e1c764a699", null ],

@@ -1,11 +1,11 @@
 <map id="Piduino::Connector::Family" name="Piduino::Connector::Family">
-<area shape="rect" id="Node000001" title=" " alt="" coords="11,277,147,477"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,135,32,200"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="30,199,48,261,43,262,25,201"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="63,135,94,200"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="81,200,81,261,76,261,76,200"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="142,135,221,200"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="175,201,154,254,150,264,145,261,150,252,170,199"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="116,5,247,85"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="184,99,184,134,179,134,179,99"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="13,312,146,535"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,144,28,216"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="25,213,45,287,47,295,41,295,39,288,24,219"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="66,144,93,216"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="80,213,82,295,77,295,79,219"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="147,144,222,216"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="179,214,158,289,154,298,149,295,153,287,176,219"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="121,5,248,95"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="185,107,187,145,182,144,184,112"/>
 </map>

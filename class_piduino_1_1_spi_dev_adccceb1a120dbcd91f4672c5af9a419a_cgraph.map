@@ -1,0 +1,5 @@
+<map id="Piduino::SpiDev::setBus" name="Piduino::SpiDev::setBus">
+<area shape="rect" id="Node000001" title="Surcharge de setBus() à partir d&#39;une variable Info." alt="" coords="5,5,180,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_spi_dev.html#a0136ed0847a348ef613c3a8fa1339774" title="Informations sur le bus." alt="" coords="228,5,381,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,17,215,19,210,19,180,22"/>
+</map>

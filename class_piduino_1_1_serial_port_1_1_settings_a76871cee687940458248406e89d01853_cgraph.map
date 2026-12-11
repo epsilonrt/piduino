@@ -1,0 +1,7 @@
+<map id="Piduino::SerialPort::Settings::operator==" name="Piduino::SerialPort::Settings::operator==">
+<area shape="rect" id="Node000001" title="equality operator" alt="" coords="5,5,173,50"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_serial_port_1_1_settings.html#a4cd9ff852c758f1cc1cf9907e550fe8f" title=" " alt="" coords="221,5,364,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,25,208,27,203,28,173,30"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_serial_port.html#af3f8c88ca01d77b34180212f28ca1f5b" title="the data baud rate for the desired direction" alt="" coords="412,5,552,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="364,25,399,28,394,28,364,30"/>
+</map>

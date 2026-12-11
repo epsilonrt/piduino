@@ -1,19 +1,19 @@
 <map id="Piduino::System::RaspianInfo::BoardInfo" name="Piduino::System::RaspianInfo::BoardInfo">
-<area shape="rect" id="Node000001" title=" " alt="" coords="95,349,273,529"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="109,214,176,279"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,279,164,333,159,334,147,280"/>
-<area shape="rect" id="Node000003" href="$struct_piduino_1_1_system_1_1_raspian_info_1_1_board_info_field.html" title=" " alt="" coords="200,207,379,287"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="270,288,244,336,239,333,265,286"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="5,5,64,71"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="33,71,33,98,36,127,45,156,62,181,88,198,115,202,146,201,184,204,183,209,146,206,114,207,86,203,58,185,41,159,31,128,28,98,28,71"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="89,5,172,71"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="134,71,143,126,153,155,169,181,188,200,184,204,165,184,148,157,138,127,129,72"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="196,5,273,71"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="232,71,229,124,231,154,239,182,243,192,238,194,233,184,226,155,223,125,226,71"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="297,5,399,71"/>
-<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="345,72,317,183,314,192,309,190,312,182,340,70"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="431,5,526,71"/>
-<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="482,71,475,128,464,158,447,184,423,206,395,222,392,217,420,202,443,181,459,155,469,126,477,71"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="559,5,601,71"/>
-<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="585,71,585,98,580,129,570,159,553,185,527,201,489,214,395,234,394,229,487,209,525,196,549,181,565,156,575,127,579,98,580,71"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="99,425,274,626"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="112,271,176,343"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,340,166,408,161,408,150,345"/>
+<area shape="rect" id="Node000003" href="$struct_piduino_1_1_system_1_1_raspian_info_1_1_board_info_field.html" title=" " alt="" coords="200,262,376,352"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="269,349,243,410,238,408,266,354"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,5,61,78"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="24,80,22,115,21,158,29,200,38,219,50,237,64,249,78,256,108,259,142,257,186,261,181,264,142,262,107,264,77,261,61,253,47,240,33,222,24,202,16,158,16,115,25,75"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="94,5,172,78"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="129,75,130,113,133,155,143,198,162,237,188,258,183,259,158,240,138,200,128,156,125,113,129,80"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="196,5,270,78"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="227,75,223,153,226,196,236,238,240,248,235,248,231,239,221,197,218,153,226,80"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="296,5,394,78"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="344,75,336,153,318,239,316,247,311,245,313,238,331,152,342,80"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="437,5,528,78"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="482,75,475,168,467,211,454,240,426,266,393,284,390,279,423,261,450,237,462,209,470,167,480,80"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="568,5,607,78"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="594,75,598,115,595,158,584,202,574,222,560,240,534,258,493,273,393,294,391,289,491,268,531,253,557,236,569,219,579,200,590,157,593,115,592,80"/>
 </map>

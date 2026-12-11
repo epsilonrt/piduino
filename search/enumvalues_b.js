@@ -32,5 +32,5 @@ var searchData=
   ['modeoutput_29',['ModeOutput',['../class_piduino_1_1_pin.html#ad7687fa9e14ec46ec18e3c4354983551a35100cfbec4325388dd08a7b46c885b7',1,'Piduino::Pin']]],
   ['modepwm_30',['ModePwm',['../class_piduino_1_1_pin.html#ad7687fa9e14ec46ec18e3c4354983551a2a569c78a0c3d4fe3c8a25739f64e4f4',1,'Piduino::Pin']]],
   ['modeunknown_31',['ModeUnknown',['../class_piduino_1_1_pin.html#ad7687fa9e14ec46ec18e3c4354983551ad6246146a6a176485a554254a2cbd4c0',1,'Piduino::Pin']]],
-  ['msbfirst_32',['MsbFirst',['../class_piduino_1_1_spi_dev_1_1_settings.html#a2e0c2997140203aaabe2d4fd9f0d6c44a1de865141925f6efa78bc4525bfd0c8f',1,'Piduino::SpiDev::Settings']]]
+  ['msbfirst_32',['MsbFirst',['../class_piduino_1_1_spi_dev_1_1_settings.html#af34db146a7e36a47e5b0b716be39143aa1de865141925f6efa78bc4525bfd0c8f',1,'Piduino::SpiDev::Settings']]]
 ];

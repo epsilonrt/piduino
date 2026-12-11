@@ -1,0 +1,30 @@
+<map id="Piduino::Implicit::Implicit" name="Piduino::Implicit::Implicit">
+<area shape="rect" id="Node000001" title="Implicit implementation /////////////////////////////////." alt="" coords="5,210,140,255"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_value.html#a5ff975a7d8017e3982b8f3507c80eb7d" title=" " alt="" coords="188,37,371,65"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,208,125,148,153,114,186,85,216,70,212,73,189,89,157,118,129,151,89,211"/>
+<area shape="rect" id="Node000007" href="$class_piduino_1_1_option.html#a4927039be497b971d6edd9bb9f20f2cf" title=" " alt="" coords="641,143,841,170"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="139,214,187,205,303,186,419,174,628,161,622,163,419,179,303,191,188,210,141,219"/>
+<area shape="rect" id="Node000008" href="$class_piduino_1_1_option.html#ac2b6e9eb118e9a75e73267a42e9a00fb" title=" " alt="" coords="641,244,841,272"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="140,246,188,255,300,274,389,284,477,287,590,281,651,275,657,275,591,286,477,292,388,290,300,279,187,260,140,251"/>
+<area shape="rect" id="Node000009" href="$class_piduino_1_1_option.html#ab22dbaed323681161ba522433fd05e25" title=" " alt="" coords="638,296,844,324"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="109,253,147,273,188,289,302,310,418,320,528,322,620,321,626,321,528,327,418,325,301,315,187,294,144,278,108,258"/>
+<area shape="rect" id="Node000010" href="$class_piduino_1_1_value.html#abf65ae25d9ae4f126cfbe4de51831e58" title="Value implementation /////////////////////////////////." alt="" coords="201,219,358,246"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="140,230,188,231,183,234,141,235"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_value.html#a0cb70c5b5bdf100c63e82a34ddec789e" title=" " alt="" coords="422,24,588,68"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="370,46,409,47,404,49,372,52"/>
+<area shape="rect" id="Node000004" href="$class_piduino_1_1_value.html#a32e6846779e4556b930382b4e5b358c7" title=" " alt="" coords="892,57,1051,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="588,48,878,65,873,67,589,53"/>
+<area shape="rect" id="Node000005" href="$class_piduino_1_1_value.html#a6fd9e86167312881336e681d79918749" title=" " alt="" coords="662,7,820,34"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="588,34,649,30,644,31,589,39"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="807,32,893,53,888,54,807,38"/>
+<area shape="rect" id="Node000006" href="$class_piduino_1_1_value.html#aac415a179998ab02eee8c9240ced59ba" title=" " alt="" coords="893,5,1050,33"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="820,17,880,19,875,20,820,23"/>
+<area shape="poly" id="edge11_Node000010_Node000007" title=" " alt="" coords="358,217,640,172,635,174,359,222"/>
+<area shape="poly" id="edge12_Node000010_Node000008" title=" " alt="" coords="358,226,468,225,591,230,657,241,651,241,590,235,468,230,359,232"/>
+<area shape="poly" id="edge17_Node000010_Node000009" title=" " alt="" coords="313,244,363,264,420,281,523,297,625,308,620,308,522,302,418,286,361,269,312,250"/>
+<area shape="rect" id="Node000011" href="$class_piduino_1_1_option.html#a867db5e83adb316fe02d4eebae9a1a86" title="Option implementation /////////////////////////////////." alt="" coords="419,244,590,272"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="358,239,406,246,401,247,359,244"/>
+<area shape="poly" id="edge14_Node000011_Node000007" title=" " alt="" coords="538,241,690,178,695,176,540,246"/>
+<area shape="poly" id="edge15_Node000011_Node000008" title=" " alt="" coords="590,255,628,258,622,258,590,260"/>
+<area shape="poly" id="edge16_Node000011_Node000009" title=" " alt="" coords="571,270,662,292,657,292,571,275"/>
+</map>

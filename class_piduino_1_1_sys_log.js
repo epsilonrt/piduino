@@ -1,6 +1,6 @@
 var class_piduino_1_1_sys_log =
 [
-    [ "Option", "class_piduino_1_1_sys_log.html#a0e343141fa3c396763a6fa54788b76e9", null ],
+    [ "Option", "class_piduino_1_1_sys_log.html#a93f5c8a6121a4daf8463219b7cd1b9bc", null ],
     [ "Facility", "class_piduino_1_1_sys_log.html#ae3e0c4c569e8046014007bb35a46691d", [
       [ "Auth", "class_piduino_1_1_sys_log.html#ae3e0c4c569e8046014007bb35a46691da8a1cb1fce8bd3aa54f52dfea0af9436b", null ],
       [ "AuthPriv", "class_piduino_1_1_sys_log.html#ae3e0c4c569e8046014007bb35a46691dae153bff329da802541d460d160f64d7c", null ],
@@ -65,8 +65,8 @@ var class_piduino_1_1_sys_log =
     [ "priorityName", "class_piduino_1_1_sys_log.html#a04bb0f8e52cc71f42cf2e55367e97b83", null ],
     [ "setMask", "class_piduino_1_1_sys_log.html#abccba34c31f94329b0114ad5a74b8567", null ],
     [ "setMaskUpTo", "class_piduino_1_1_sys_log.html#aedc95e355a95cc342d45fa71bbc3838b", null ],
-    [ "setPriority", "class_piduino_1_1_sys_log.html#a37f32761e7c7957a5122be9b570d888a", null ],
     [ "setPriority", "class_piduino_1_1_sys_log.html#ab74b9d038c69d1366b7e45b8e35c0b94", null ],
+    [ "setPriority", "class_piduino_1_1_sys_log.html#a37f32761e7c7957a5122be9b570d888a", null ],
     [ "sync", "class_piduino_1_1_sys_log.html#ab1a2328e21d38c0353a925cfcccacb71", null ],
     [ "m_facility", "class_piduino_1_1_sys_log.html#a1b61f919bc642f323e57b35ac076a774", null ],
     [ "m_isopen", "class_piduino_1_1_sys_log.html#a4070d9dc1feadd22e4d6c8b6e19b4602", null ],

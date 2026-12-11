@@ -8,7 +8,7 @@ var searchData=
   ['_7econsoleoptionprinter_5',['~ConsoleOptionPrinter',['../class_piduino_1_1_console_option_printer.html#a5b84403b110f30ee153fb10a702fe658',1,'Piduino::ConsoleOptionPrinter']]],
   ['_7econverter_6',['~Converter',['../class_piduino_1_1_converter.html#a425b9c96ecbdd43bb48bb557fea5d14a',1,'Piduino::Converter']]],
   ['_7edatabase_7',['~Database',['../class_piduino_1_1_database.html#a0d713bdf1b578f05e4c7bc23040b8358',1,'Piduino::Database']]],
-  ['_7efamily_8',['~family',['../class_piduino_1_1_database_1_1_board_1_1_family.html#adf7ffbe151039a8bd9c1837ba69699f5',1,'Piduino::Database::Board::Family::~Family()'],['../group__piduino__gpio__connector.html#gaa9593b5ae026f3d8fff8d997bfdb950a',1,'Piduino::Connector::Family::~Family()'],['../class_piduino_1_1_so_c_1_1_family.html#a392610fa692e31166ac5bcc0c021f64d',1,'Piduino::SoC::Family::~Family()']]],
+  ['_7efamily_8',['~Family',['../class_piduino_1_1_database_1_1_board_1_1_family.html#adf7ffbe151039a8bd9c1837ba69699f5',1,'Piduino::Database::Board::Family::~Family()'],['../group__piduino__gpio__connector.html#gaa9593b5ae026f3d8fff8d997bfdb950a',1,'Piduino::Connector::Family::~Family()'],['../class_piduino_1_1_so_c_1_1_family.html#a392610fa692e31166ac5bcc0c021f64d',1,'Piduino::SoC::Family::~Family()']]],
   ['_7efifo_9',['~Fifo',['../class_piduino_1_1_fifo.html#a5432579c1ac425ac31648a75a4e0598d',1,'Piduino::Fifo']]],
   ['_7efiledevice_10',['~FileDevice',['../class_piduino_1_1_file_device.html#ab16685dc09787a329015f288da8e9355',1,'Piduino::FileDevice']]],
   ['_7egpio_11',['~Gpio',['../class_piduino_1_1_gpio.html#a59d9edd26ec20828dd6f5061e7f5269e',1,'Piduino::Gpio']]],

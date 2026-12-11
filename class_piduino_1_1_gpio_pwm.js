@@ -1,7 +1,7 @@
 var class_piduino_1_1_gpio_pwm =
 [
-    [ "Mode", "class_piduino_1_1_gpio_pwm.html#a7e0ab3ba3a70e4ac238d8756739a2306", null ],
-    [ "OpenMode", "class_piduino_1_1_gpio_pwm.html#a60c9a272f283ded80ed7fddfb31756b9", null ],
+    [ "Mode", "class_piduino_1_1_gpio_pwm.html#a6dbf8269cd7da9676c5f5d6d4f1e1946", null ],
+    [ "OpenMode", "class_piduino_1_1_gpio_pwm.html#ac8641b1b9c742d358c5807e314dd91e1", null ],
     [ "ModeFlag", "class_piduino_1_1_gpio_pwm.html#a5425ba8313fa55335fb63d0f6a682f70", [
       [ "NoMode", "class_piduino_1_1_gpio_pwm.html#a5425ba8313fa55335fb63d0f6a682f70a0e78498766e87f146b4076a81a82d370", null ],
       [ "NormalMode", "class_piduino_1_1_gpio_pwm.html#a5425ba8313fa55335fb63d0f6a682f70a6cc2481ea4d5f2ffc4f9b950aee35785", null ],

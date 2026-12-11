@@ -1,0 +1,5 @@
+<map id="Piduino::SerialPort::Settings::Settings" name="Piduino::SerialPort::Settings::Settings">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,149,50"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_serial_port.html#af3f8c88ca01d77b34180212f28ca1f5b" title="the data baud rate for the desired direction" alt="" coords="197,5,337,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,25,184,27,179,28,149,30"/>
+</map>

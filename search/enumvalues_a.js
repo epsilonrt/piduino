@@ -10,5 +10,5 @@ var searchData=
   ['local7_7',['Local7',['../class_piduino_1_1_sys_log.html#ae3e0c4c569e8046014007bb35a46691da06f7b94bad9327dc703e28a59dd36738',1,'Piduino::SysLog']]],
   ['long_5fname_8',['long_name',['../namespace_piduino.html#aa8fd5007550a58db50fbf3084391a747a2fc6351aa4209f68fb16e85c6104f96c',1,'Piduino']]],
   ['lpr_9',['Lpr',['../class_piduino_1_1_sys_log.html#ae3e0c4c569e8046014007bb35a46691da731bdabacd6bfc703541423d7caab875',1,'Piduino::SysLog']]],
-  ['lsbfirst_10',['LsbFirst',['../class_piduino_1_1_spi_dev_1_1_settings.html#a2e0c2997140203aaabe2d4fd9f0d6c44a8ed2aca945a6474d007143a9a522d5a4',1,'Piduino::SpiDev::Settings']]]
+  ['lsbfirst_10',['LsbFirst',['../class_piduino_1_1_spi_dev_1_1_settings.html#af34db146a7e36a47e5b0b716be39143aa8ed2aca945a6474d007143a9a522d5a4',1,'Piduino::SpiDev::Settings']]]
 ];

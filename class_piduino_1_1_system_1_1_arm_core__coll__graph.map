@@ -1,18 +1,18 @@
 <map id="Piduino::System::ArmCore" name="Piduino::System::ArmCore">
-<area shape="rect" id="Node000001" title=" " alt="" coords="237,463,421,528"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="205,148,284,213"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="267,212,278,236,295,292,309,348,326,446,320,447,304,349,290,293,273,238,262,215"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="67,276,246,341"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="219,215,200,239,184,264,180,261,196,236,214,212"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="179,5,310,85"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="247,99,247,148,242,148,242,99"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="164,341,179,390,191,415,208,437,225,452,222,456,204,440,187,418,174,392,159,342"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="5,148,127,213"/>
-<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="76,226,87,251,108,274,104,278,82,253,71,228"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="55,13,77,78"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="69,78,69,131,63,131,63,78"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="375,276,434,341"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="394,343,350,448,345,446,389,341"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="479,276,509,341"/>
-<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="497,342,490,391,481,417,467,440,437,465,433,461,463,437,476,415,485,390,492,341"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="239,548,420,620"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="209,168,285,240"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="269,237,281,263,301,334,315,407,329,532,324,530,310,408,296,336,276,265,268,242"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="74,313,249,385"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="215,242,201,265,184,299,179,296,197,263,218,237"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="183,5,311,95"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="248,107,249,168,244,167,246,112"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="163,383,168,417,175,453,188,490,208,522,228,542,223,542,204,525,183,492,170,455,163,418,161,388"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,168,123,240"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="65,252,79,288,101,312,96,314,75,290,65,258"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="55,14,74,86"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="64,83,67,151,62,151,64,89"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="382,313,437,385"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="397,383,389,410,348,533,343,530,384,408,394,387"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="485,313,513,385"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="504,383,505,418,501,454,491,492,472,525,455,542,436,555,434,550,452,538,467,522,486,490,496,453,500,417,501,387"/>
 </map>

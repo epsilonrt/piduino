@@ -1,9 +1,9 @@
 <map id="Piduino::Max1161x::Info" name="Piduino::Max1161x::Info">
-<area shape="rect" id="Node000001" title="Structure containing information about the Max1161x converter." alt="" coords="38,163,209,268"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,84,71"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="61,70,96,147,91,149,56,72"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="108,5,139,71"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="126,71,126,146,121,146,121,71"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="175,5,234,71"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="201,71,191,105,178,140,173,150,168,147,173,138,186,103,196,70"/>
+<area shape="rect" id="Node000001" title="Structure containing information about the Max1161x converter." alt="" coords="34,195,201,312"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,80,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="53,75,84,170,87,180,82,180,78,172,51,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="104,5,131,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="119,75,120,179,115,178,116,80"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="179,5,234,78"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="204,75,196,124,180,172,175,182,171,179,175,170,191,122,201,80"/>
 </map>

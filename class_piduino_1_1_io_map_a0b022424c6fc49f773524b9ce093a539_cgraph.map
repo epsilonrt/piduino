@@ -1,0 +1,7 @@
+<map id="Piduino::IoMap::open" name="Piduino::IoMap::open">
+<area shape="rect" id="Node000001" title="Open a memory mapping on /dev/mem." alt="" coords="5,32,163,60"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_io_map.html#aaac26657e53aefb3beffc91f96a5362a" title="Base address of the mapped area." alt="" coords="211,5,367,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,33,198,31,192,32,163,38"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_io_map.html#af4c660932a4c9f7616caaceb150bd72f" title="Size of the mapped area." alt="" coords="213,57,364,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="163,53,201,60,195,60,163,58"/>
+</map>

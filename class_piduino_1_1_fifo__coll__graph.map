@@ -1,7 +1,7 @@
 <map id="Piduino::Fifo" name="Piduino::Fifo">
-<area shape="rect" id="Node000001" title=" " alt="" coords="40,163,135,488"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,76,71"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="47,70,55,138,57,146,51,147,50,139,41,71"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="101,5,167,71"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="131,71,119,147,114,146,126,70"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="37,195,128,558"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,72,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="39,75,46,171,47,178,42,178,41,172,38,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="96,5,160,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="124,75,112,179,107,178,123,80"/>
 </map>

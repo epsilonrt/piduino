@@ -1,0 +1,5 @@
+<map id="Piduino::I2cDev::Info::operator==" name="Piduino::I2cDev::Info::operator==">
+<area shape="rect" id="Node000001" title="Equality comparison operator." alt="" coords="5,5,160,50"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_i2c_dev_1_1_info.html#a7ba9aa7a7c980f0ce475f9a0dfb20fd5" title="Constructs an Info object with the specified bus ID." alt="" coords="208,5,362,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,25,195,27,190,28,160,30"/>
+</map>

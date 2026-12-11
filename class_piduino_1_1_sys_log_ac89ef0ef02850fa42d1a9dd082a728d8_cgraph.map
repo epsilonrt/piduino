@@ -1,0 +1,5 @@
+<map id="Piduino::SysLog::facilityName" name="Piduino::SysLog::facilityName">
+<area shape="rect" id="Node000001" title="Name of a facility." alt="" coords="5,5,221,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_sys_log.html#a8b337f4ed33c46e599d6a58e89f9de5b" title="Reads the current facility." alt="" coords="269,5,445,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,17,256,19,250,19,221,22"/>
+</map>

@@ -1,7 +1,7 @@
 var class_piduino_1_1_system_1_1_raspian_info =
 [
-    [ "BoardInfo", "union_piduino_1_1_system_1_1_raspian_info_1_1_board_info.html", "union_piduino_1_1_system_1_1_raspian_info_1_1_board_info" ],
     [ "BoardInfoField", "struct_piduino_1_1_system_1_1_raspian_info_1_1_board_info_field.html", "struct_piduino_1_1_system_1_1_raspian_info_1_1_board_info_field" ],
+    [ "BoardInfo", "union_piduino_1_1_system_1_1_raspian_info_1_1_board_info.html", "union_piduino_1_1_system_1_1_raspian_info_1_1_board_info" ],
     [ "BoardType", "class_piduino_1_1_system_1_1_raspian_info.html#a112eab6bd41408cc7814fd503e02cc48", [
       [ "RpiA", "class_piduino_1_1_system_1_1_raspian_info.html#a112eab6bd41408cc7814fd503e02cc48abb6935f5cac3cfa78cd3fe76e1aee49b", null ],
       [ "RpiB", "class_piduino_1_1_system_1_1_raspian_info.html#a112eab6bd41408cc7814fd503e02cc48a57698a1be40307a3dd3652889d001957", null ],

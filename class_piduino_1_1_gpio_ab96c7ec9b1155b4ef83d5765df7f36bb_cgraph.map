@@ -1,0 +1,6 @@
+<map id="Piduino::Gpio::connector" name="Piduino::Gpio::connector">
+<area shape="rect" id="Node000001" title="Connecteur." alt="" coords="5,29,185,57"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_gpio.html#a1574f0490ae4a8ede8317663c105b4bf" title=" " alt="" coords="233,29,414,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,41,220,43,214,43,185,46"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="284,28,278,20,283,11,298,5,323,3,350,5,366,14,361,14,349,10,323,8,300,10,286,15,283,20,289,30"/>
+</map>

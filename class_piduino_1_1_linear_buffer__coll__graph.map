@@ -1,7 +1,7 @@
 <map id="Piduino::LinearBuffer" name="Piduino::LinearBuffer">
-<area shape="rect" id="Node000001" title=" " alt="" coords="13,163,162,448"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,57,71"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="32,71,35,138,37,146,32,147,30,139,27,71"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="122,5,165,71"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="139,71,123,147,118,146,134,70"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="14,195,160,513"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,54,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="27,75,30,122,34,171,35,179,30,179,28,172,24,122,27,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="125,5,164,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="139,75,122,180,117,178,137,80"/>
 </map>

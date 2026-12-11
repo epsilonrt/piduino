@@ -63,7 +63,7 @@ var NAVTREEINDEX =
 "annotated.html",
 "class_piduino_1_1_database_1_1_board.html#a7c41b55b6992bc07464a8a0f22b50907",
 "class_piduino_1_1_gpio_pwm.html#a096af715ac66a137616be8dab7dad6bf",
-"class_piduino_1_1_io_device.html#aae2ead67d734d911381bfb830817f913",
+"class_piduino_1_1_io_device.html#abb7602084cbc8b7c5ce1ef407595adf0",
 "class_piduino_1_1_max7311.html#a5425ba8313fa55335fb63d0f6a682f70a39cdeda3d7bdb34ad3317020e2ee3eb8",
 "class_piduino_1_1_mcp4728.html#a2a0ec5b937a12979efce01ca6a83add8",
 "class_piduino_1_1_pin.html#ad7687fa9e14ec46ec18e3c4354983551ad5ff3bcc2af58da652efb9e5c158cc76",
@@ -73,5 +73,6 @@ var NAVTREEINDEX =
 "functions_w.html"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+var SYNCONMSG = 'click to disable panel synchronization';
+var SYNCOFFMSG = 'click to enable panel synchronization';
+var LISTOFALLMEMBERS = 'List of all members';

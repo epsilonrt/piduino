@@ -1,17 +1,17 @@
 <map id="Piduino::SocPwm" name="Piduino::SocPwm">
-<area shape="rect" id="Node000001" title=" " alt="" coords="129,1172,255,1297"/>
-<area shape="rect" id="Node000002" href="$class_piduino_1_1_converter.html" title="The Converter class provides an interface for analog&#45;to&#45;digital and digital&#45;to&#45;analog converters." alt="" coords="100,737,284,1123"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,1137,195,1172,189,1172,189,1137"/>
-<area shape="rect" id="Node000003" href="$class_piduino_1_1_io_device.html" title="Abstract base class for input/output devices." alt="" coords="12,389,185,675"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="138,688,149,736,144,738,133,689"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="5,261,192,327"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="101,327,101,373,96,373,96,327"/>
-<area shape="rect" id="Node000005" href="$class_private.html" title="Internal implementation class for GpioDevice." alt="" coords="37,133,97,199"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="77,198,89,245,84,246,72,200"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="121,133,271,199"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="165,211,125,263,121,259,161,208"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="185,5,207,71"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="199,71,199,117,193,117,193,71"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="210,499,361,565"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="281,565,243,722,238,721,275,564"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="128,1311,250,1451"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_converter.html" title="The Converter class provides an interface for analog&#45;to&#45;digital and digital&#45;to&#45;analog converters." alt="" coords="98,832,280,1262"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,1275,192,1313,187,1311,188,1279"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_io_device.html" title="Abstract base class for input/output devices." alt="" coords="11,441,183,759"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="133,771,148,832,142,832,133,776"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,296,189,368"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="97,366,100,425,95,424,97,371"/>
+<area shape="rect" id="Node000005" href="$class_private.html" title="Internal implementation class for GpioDevice." alt="" coords="36,151,92,223"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="72,220,88,279,83,280,72,225"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="116,151,262,223"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="158,238,122,297,117,295,160,233"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="180,5,198,78"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="189,75,192,134,187,133,189,80"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="208,564,354,636"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="275,634,239,816,234,815,273,639"/>
 </map>

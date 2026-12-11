@@ -1,22 +1,24 @@
 <map id="Piduino::OptionPrinter" name="Piduino::OptionPrinter">
-<area shape="rect" id="Node000001" title="Base class for an OptionPrinter." alt="" coords="306,821,462,927"/>
-<area shape="rect" id="Node000002" href="$class_piduino_1_1_option_parser.html" title="OptionParser manages all Options." alt="" coords="307,433,461,759"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="387,759,387,805,381,805,381,759"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="117,276,259,356"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="218,355,300,471,295,474,213,358"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="5,148,155,213"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="88,213,95,232,105,250,115,263,111,266,100,254,90,234,83,214"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="137,13,159,78"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="139,70,106,135,101,132,134,68"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="179,148,301,213"/>
-<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="162,62,211,133,207,136,157,65"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="198,226,192,238,187,257,186,276,181,276,182,256,187,236,194,223"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="295,283,473,349"/>
-<area shape="poly" id="edge11_Node000009_Node000006" title=" " alt="" coords="286,221,351,281,348,285,282,225"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="461,148,539,213"/>
-<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="524,213,533,236,538,242,548,238,560,231,571,227,577,237,573,265,525,410,502,458,473,502,469,499,498,456,520,408,568,264,572,237,570,232,562,235,550,243,537,247,528,239,519,215"/>
-<area shape="poly" id="edge10_Node000009_Node000007" title=" " alt="" coords="475,215,425,272,421,269,471,212"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="435,5,565,85"/>
-<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="503,99,503,148,497,148,497,99"/>
-<area shape="poly" id="edge9_Node000002_Node000009" title=" " alt="" coords="387,349,387,417,381,417,381,349"/>
+<area shape="rect" id="Node000001" title="Base class for an OptionPrinter." alt="" coords="326,1079,479,1196"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_option_parser.html" title="OptionParser manages all Options." alt="" coords="327,643,478,1006"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="404,1004,405,1063,400,1060,401,1008"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="137,458,275,548"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="233,545,321,685,315,686,232,550"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,313,186,385"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="99,383,108,409,119,433,129,445,124,447,115,436,103,411,99,388"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="43,159,188,232"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="109,249,103,314,98,313,109,243"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="173,5,192,78"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="172,66,140,144,135,143,174,61"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="210,313,328,385"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="192,73,257,296,252,297,191,78"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="214,399,211,410,204,434,203,459,198,458,199,433,206,408,216,394"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="315,467,490,539"/>
+<area shape="poly" id="edge12_Node000010_Node000007" title=" " alt="" coords="309,394,374,467,369,468,310,399"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="488,313,564,385"/>
+<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="549,382,561,408,567,422,575,429,584,436,590,447,592,467,587,498,550,620,524,676,490,728,486,724,519,673,545,618,582,497,587,466,585,449,580,440,571,433,563,425,556,410,548,387"/>
+<area shape="poly" id="edge11_Node000010_Node000008" title=" " alt="" coords="496,387,444,455,439,452,499,383"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="462,151,590,240"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="527,253,529,314,524,313,526,258"/>
+<area shape="poly" id="edge10_Node000002_Node000010" title=" " alt="" coords="403,537,405,627,400,626,401,542"/>
 </map>

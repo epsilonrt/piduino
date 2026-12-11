@@ -1,0 +1,5 @@
+<map id="Piduino::I2cDev::I2cDev" name="Piduino::I2cDev::I2cDev">
+<area shape="rect" id="Node000001" title="Constructs an I2cDev object for the specified I2C bus." alt="" coords="5,5,180,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_i2c_dev.html#aaba5f29f174c6076ec2d4234958c12ab" title="Gets the current I2C bus information." alt="" coords="228,5,380,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,17,215,19,210,19,180,22"/>
+</map>

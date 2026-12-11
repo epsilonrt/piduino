@@ -1,0 +1,5 @@
+<map id="Piduino::I2cDev::Info::setPath" name="Piduino::I2cDev::Info::setPath">
+<area shape="rect" id="Node000001" title="Sets the device path and extracts the corresponding bus ID." alt="" coords="5,5,160,50"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_i2c_dev_1_1_info.html#a94ae5bf0eb3670b165c6ad678e5a7369" title="Gets the device path for this I2C bus." alt="" coords="208,5,362,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,25,195,27,190,28,160,30"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="Gpio2::Line::Line" name="Gpio2::Line::Line">
+<area shape="rect" id="Node000001" title="Constructor for the Line class with a LineRequest object." alt="" coords="5,5,135,33"/>
+<area shape="rect" id="Node000002" href="$class_gpio2_1_1_line.html#a339497997acde6bf3c00aebfeed08e9f" title="Gets the current line request configuration." alt="" coords="183,5,334,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,17,170,19,164,19,135,22"/>
+</map>

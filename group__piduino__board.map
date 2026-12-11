@@ -1,19 +1,19 @@
 <map id="Board" name="Board">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,376,65,401"/>
-<area shape="rect" id="Node000002" href="$group__piduino__configfile.html" title=" " alt="" coords="163,5,317,31"/>
-<area shape="rect" id="Node000003" href="$group__piduino__database.html" title=" " alt="" coords="198,55,282,80"/>
-<area shape="rect" id="Node000004" href="$group__piduino__filedevice.html" title=" " alt="" coords="193,104,287,129"/>
-<area shape="rect" id="Node000005" href="$group__piduino__filestream.html" title=" " alt="" coords="192,153,288,179"/>
-<area shape="rect" id="Node000006" href="$group__piduino__global.html" title=" " alt="" coords="172,203,308,228"/>
-<area shape="rect" id="Node000007" href="$group__piduino__iomap.html" title=" " alt="" coords="169,252,311,277"/>
-<area shape="rect" id="Node000008" href="$group__piduino__linearbuffer.html" title=" " alt="" coords="187,301,293,327"/>
-<area shape="rect" id="Node000009" href="$group__piduino__manufacturer.html" title=" " alt="" coords="196,351,284,376"/>
-<area shape="rect" id="Node000010" href="$group__piduino__sceduler.html" title=" " alt="" coords="197,400,283,425"/>
-<area shape="rect" id="Node000011" href="$group__piduino__serialport.html" title=" " alt="" coords="195,449,285,475"/>
-<area shape="rect" id="Node000012" href="$group__piduino__soc.html" title=" " alt="" coords="217,499,263,524"/>
-<area shape="rect" id="Node000013" href="$group__piduino__spidev.html" title=" " alt="" coords="205,548,275,573"/>
-<area shape="rect" id="Node000014" href="$group__piduino__syslog.html" title=" " alt="" coords="175,597,305,623"/>
-<area shape="rect" id="Node000015" href="$group__piduino__system.html" title=" " alt="" coords="205,647,275,672"/>
-<area shape="rect" id="Node000016" href="$group__piduino__terminal.html" title=" " alt="" coords="201,696,279,721"/>
-<area shape="rect" id="Node000017" href="$group__piduino__terminalnotifier.html" title=" " alt="" coords="187,745,293,771"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,396,65,424"/>
+<area shape="rect" id="Node000002" href="$group__piduino__configfile.html" title=" " alt="" coords="161,5,314,33"/>
+<area shape="rect" id="Node000003" href="$group__piduino__database.html" title=" " alt="" coords="196,57,279,85"/>
+<area shape="rect" id="Node000004" href="$group__piduino__filedevice.html" title=" " alt="" coords="191,109,284,137"/>
+<area shape="rect" id="Node000005" href="$group__piduino__filestream.html" title=" " alt="" coords="190,161,285,189"/>
+<area shape="rect" id="Node000006" href="$group__piduino__global.html" title=" " alt="" coords="170,213,305,241"/>
+<area shape="rect" id="Node000007" href="$group__piduino__iomap.html" title=" " alt="" coords="166,265,308,293"/>
+<area shape="rect" id="Node000008" href="$group__piduino__linearbuffer.html" title=" " alt="" coords="185,317,290,345"/>
+<area shape="rect" id="Node000009" href="$group__piduino__manufacturer.html" title=" " alt="" coords="194,369,281,397"/>
+<area shape="rect" id="Node000010" href="$group__piduino__sceduler.html" title=" " alt="" coords="195,421,280,449"/>
+<area shape="rect" id="Node000011" href="$group__piduino__serialport.html" title=" " alt="" coords="193,473,282,501"/>
+<area shape="rect" id="Node000012" href="$group__piduino__soc.html" title=" " alt="" coords="214,525,260,553"/>
+<area shape="rect" id="Node000013" href="$group__piduino__spidev.html" title=" " alt="" coords="203,577,272,605"/>
+<area shape="rect" id="Node000014" href="$group__piduino__syslog.html" title=" " alt="" coords="173,629,302,657"/>
+<area shape="rect" id="Node000015" href="$group__piduino__system.html" title=" " alt="" coords="202,681,272,709"/>
+<area shape="rect" id="Node000016" href="$group__piduino__terminal.html" title=" " alt="" coords="199,733,276,761"/>
+<area shape="rect" id="Node000017" href="$group__piduino__terminalnotifier.html" title=" " alt="" coords="184,785,290,813"/>
 </map>

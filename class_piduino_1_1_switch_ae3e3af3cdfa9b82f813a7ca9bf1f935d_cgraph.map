@@ -1,0 +1,17 @@
+<map id="Piduino::Switch::Switch" name="Piduino::Switch::Switch">
+<area shape="rect" id="Node000001" title="Switch implementation /////////////////////////////////." alt="" coords="5,123,177,151"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_value.html#a5ff975a7d8017e3982b8f3507c80eb7d" title=" " alt="" coords="429,5,585,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,120,168,98,224,77,321,53,416,38,411,41,322,58,225,82,170,103,122,125"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_option.html#a4927039be497b971d6edd9bb9f20f2cf" title=" " alt="" coords="429,76,585,121"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="135,120,178,109,224,100,322,92,416,93,411,95,322,97,225,105,180,114,138,125"/>
+<area shape="rect" id="Node000004" href="$class_piduino_1_1_option.html#ac2b6e9eb118e9a75e73267a42e9a00fb" title=" " alt="" coords="429,147,585,191"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="136,149,179,160,225,169,322,175,416,176,411,177,322,181,224,174,178,166,136,154"/>
+<area shape="rect" id="Node000005" href="$class_piduino_1_1_option.html#ab22dbaed323681161ba522433fd05e25" title=" " alt="" coords="429,219,585,263"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="129,149,225,181,323,205,417,225,411,226,321,210,224,186,129,154"/>
+<area shape="rect" id="Node000006" href="$class_piduino_1_1_value.html#abf65ae25d9ae4f126cfbe4de51831e58" title=" " alt="" coords="225,115,381,159"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="176,134,212,136,207,138,177,140"/>
+<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="340,112,428,61,439,58,444,56,430,66,342,117"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="381,120,417,115,412,117,382,125"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="381,147,417,154,411,155,382,152"/>
+<area shape="poly" id="edge9_Node000006_Node000005" title=" " alt="" coords="347,157,430,201,447,212,442,211,428,206,346,163"/>
+</map>

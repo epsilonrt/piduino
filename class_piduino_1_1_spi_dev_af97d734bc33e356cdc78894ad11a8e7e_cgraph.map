@@ -1,0 +1,5 @@
+<map id="Piduino::SpiDev::open" name="Piduino::SpiDev::open">
+<area shape="rect" id="Node000001" title="Ouverture du bus SPI La configuration settings() est appliquée." alt="" coords="5,5,168,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_spi_dev.html#ab8d9551071f9667a6f703541f12b3107" title="Mode de fonctionnement cf setMode()." alt="" coords="216,5,383,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,17,203,19,197,19,168,22"/>
+</map>

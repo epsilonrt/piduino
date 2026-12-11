@@ -1,0 +1,7 @@
+<map id="Piduino::Max7311::Max7311" name="Piduino::Max7311::Max7311">
+<area shape="rect" id="Node000001" title="Constructs a Max7311 object for the specified I2C bus and device address." alt="" coords="5,14,211,42"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_i2c_dev_1_1_info.html#af50f8afd6d7db2965dd108b2b15f0cdc" title="Gets information about the default I2C bus on the system." alt="" coords="259,5,413,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,25,246,27,240,28,211,30"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_i2c_dev_1_1_info.html#a7ba9aa7a7c980f0ce475f9a0dfb20fd5" title="Constructs an Info object with the specified bus ID." alt="" coords="461,5,615,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="413,25,448,28,443,28,413,30"/>
+</map>

@@ -1,8 +1,8 @@
 var class_piduino_1_1_max1161x =
 [
     [ "Info", "struct_piduino_1_1_max1161x_1_1_info.html", "struct_piduino_1_1_max1161x_1_1_info" ],
-    [ "Mode", "class_piduino_1_1_max1161x.html#a7e0ab3ba3a70e4ac238d8756739a2306", null ],
-    [ "OpenMode", "class_piduino_1_1_max1161x.html#a60c9a272f283ded80ed7fddfb31756b9", null ],
+    [ "Mode", "class_piduino_1_1_max1161x.html#a6dbf8269cd7da9676c5f5d6d4f1e1946", null ],
+    [ "OpenMode", "class_piduino_1_1_max1161x.html#ac8641b1b9c742d358c5807e314dd91e1", null ],
     [ "MaxIndex", "class_piduino_1_1_max1161x.html#a8e0b218cbe25e9b4cd39bba63e4a66ac", [
       [ "Max11612", "class_piduino_1_1_max1161x.html#a8e0b218cbe25e9b4cd39bba63e4a66aca346d853134fc008ce7fc8d626efc5e48", null ],
       [ "Max11613", "class_piduino_1_1_max1161x.html#a8e0b218cbe25e9b4cd39bba63e4a66acae4640f7fd59df542e42f180cfd21a7a6", null ],

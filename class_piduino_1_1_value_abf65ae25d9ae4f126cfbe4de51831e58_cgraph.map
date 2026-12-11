@@ -1,0 +1,14 @@
+<map id="Piduino::Value::Value" name="Piduino::Value::Value">
+<area shape="rect" id="Node000001" title="Value implementation /////////////////////////////////." alt="" coords="5,75,163,102"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_option.html#a4927039be497b971d6edd9bb9f20f2cf" title=" " alt="" coords="432,5,633,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,72,157,52,210,35,315,19,419,16,414,18,316,25,211,40,159,57,115,76"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_option.html#ac2b6e9eb118e9a75e73267a42e9a00fb" title=" " alt="" coords="432,63,633,90"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="163,88,382,86,420,86,415,87,382,91,163,93"/>
+<area shape="rect" id="Node000004" href="$class_piduino_1_1_option.html#a867db5e83adb316fe02d4eebae9a1a86" title="Option implementation /////////////////////////////////." alt="" coords="211,49,382,77"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="162,77,197,74,192,76,163,82"/>
+<area shape="rect" id="Node000005" href="$class_piduino_1_1_option.html#ab22dbaed323681161ba522433fd05e25" title=" " alt="" coords="430,127,635,154"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="163,95,416,124,413,129,163,100"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="374,46,442,36,437,37,375,51"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="382,65,419,70,414,70,382,71"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="342,75,476,121,471,122,341,80"/>
+</map>

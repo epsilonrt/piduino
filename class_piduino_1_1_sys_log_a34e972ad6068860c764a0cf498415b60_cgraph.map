@@ -1,6 +1,6 @@
 <map id="Piduino::SysLog::facilityName" name="Piduino::SysLog::facilityName">
-<area shape="rect" id="Node000001" title="Name of the current facility." alt="" coords="5,29,221,55"/>
-<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="74,31,65,21,70,11,86,5,113,3,148,7,157,11,161,17,157,20,154,15,146,12,113,8,87,10,73,15,71,20,78,27"/>
-<area shape="rect" id="Node000002" href="$class_piduino_1_1_sys_log.html#a8b337f4ed33c46e599d6a58e89f9de5b" title="Reads the current facility." alt="" coords="269,29,447,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="222,39,256,39,256,45,222,45"/>
+<area shape="rect" id="Node000001" title="Name of the current facility." alt="" coords="5,29,221,57"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="71,28,65,20,70,11,86,5,113,3,142,5,159,14,153,14,140,10,113,8,88,10,73,15,70,20,76,29"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_sys_log.html#a8b337f4ed33c46e599d6a58e89f9de5b" title="Reads the current facility." alt="" coords="269,29,445,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,41,256,43,250,43,221,46"/>
 </map>

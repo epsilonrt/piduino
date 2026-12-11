@@ -1,5 +1,5 @@
 <map id="Piduino::Fifo::pull" name="Piduino::Fifo::pull">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,140,31"/>
-<area shape="rect" id="Node000002" href="$class_piduino_1_1_fifo.html#abe1d74ea3ea2d22ed6ffcffcc1aaaed1" title=" " alt="" coords="188,5,339,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,15,175,15,175,21,140,21"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,139,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_fifo.html#abe1d74ea3ea2d22ed6ffcffcc1aaaed1" title=" " alt="" coords="187,5,337,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,17,174,19,168,19,139,22"/>
 </map>

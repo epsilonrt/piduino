@@ -1,5 +1,5 @@
 <map id="Piduino::Pin::Number" name="Piduino::Pin::Number">
-<area shape="rect" id="Node000001" title="Holds various numbering representations for a pin." alt="" coords="5,221,156,287"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="65,5,96,71"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,71,83,205,78,205,78,71"/>
+<area shape="rect" id="Node000001" title="Holds various numbering representations for a pin." alt="" coords="5,285,152,357"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="65,5,92,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,76,81,268,76,268,76,78"/>
 </map>

@@ -1,0 +1,12 @@
+<map id="Piduino::Value::assign_to" name="Piduino::Value::assign_to">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,189,58"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_value.html#a0cb70c5b5bdf100c63e82a34ddec789e" title=" " alt="" coords="237,22,403,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,42,223,44,218,45,189,47"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_value.html#a32e6846779e4556b930382b4e5b358c7" title=" " alt="" coords="656,5,816,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="403,37,643,25,638,25,404,42"/>
+<area shape="rect" id="Node000004" href="$class_piduino_1_1_value.html#a6fd9e86167312881336e681d79918749" title=" " alt="" coords="451,56,608,84"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="404,52,438,59,433,58,404,57"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="588,53,659,38,665,37,589,58"/>
+<area shape="rect" id="Node000005" href="$class_piduino_1_1_value.html#aac415a179998ab02eee8c9240ced59ba" title=" " alt="" coords="657,57,815,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="609,68,645,71,639,71,609,73"/>
+</map>

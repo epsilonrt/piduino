@@ -1,9 +1,15 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,5,120,31"/>
-<area shape="rect" id="Node000001" title=" " alt="" coords="168,5,287,31"/>
-<area shape="poly" id="edge31_Node000000_Node000001" title=" " alt="" coords="134,15,168,15,168,21,134,21"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="335,5,499,31"/>
-<area shape="poly" id="edge32_Node000001_Node000002" title=" " alt="" coords="300,15,334,15,334,21,300,21"/>
-<area shape="rect" id="Node000003" href="$class_piduino_1_1invalid__option.html" title=" " alt="" coords="547,5,717,31"/>
-<area shape="poly" id="edge33_Node000002_Node000003" title=" " alt="" coords="513,15,546,15,546,21,513,21"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,14,112,42"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="160,14,329,42"/>
+<area shape="poly" id="edge34_Node000000_Node000001" title=" " alt="" coords="127,25,162,27,157,29,128,30"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="377,5,521,50"/>
+<area shape="poly" id="edge35_Node000001_Node000002" title=" " alt="" coords="345,25,379,27,374,28,345,30"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="599,16,702,44"/>
+<area shape="poly" id="edge36_Node000002_Node000003" title=" " alt="" coords="537,26,601,29,596,30,537,31"/>
+<area shape="rect" id="Node000004" href="$class_piduino_1_1_sys_log.html" title="System logger." alt="" coords="780,44,903,72"/>
+<area shape="poly" id="edge37_Node000003_Node000004" title=" " alt="" coords="718,37,782,49,777,49,718,43"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="396,74,503,102"/>
+<area shape="rect" id="Node000005" href="$class_piduino_1_1_sys_log_buffer.html" title=" " alt="" coords="569,70,732,98"/>
+<area shape="poly" id="edge38_Node000006_Node000005" title=" " alt="" coords="518,84,572,85,566,85,518,89"/>
+<area shape="poly" id="edge39_Node000005_Node000004" title=" " alt="" coords="747,68,777,67,782,66,747,73"/>
 </map>

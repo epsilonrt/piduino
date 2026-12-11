@@ -1,0 +1,5 @@
+<map id="Piduino::Pin::setPull" name="Piduino::Pin::setPull">
+<area shape="rect" id="Node000001" title="Sets the pull resistor configuration." alt="" coords="5,5,155,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_pin.html#a9cc36ebcfadc2d7368c928485f406aab" title="Returns the current pull resistor configuration." alt="" coords="203,5,332,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,17,190,19,185,19,155,22"/>
+</map>

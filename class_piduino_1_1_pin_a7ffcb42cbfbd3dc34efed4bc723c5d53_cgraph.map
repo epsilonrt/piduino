@@ -1,0 +1,6 @@
+<map id="Piduino::Pin::Pin" name="Piduino::Pin::Pin">
+<area shape="rect" id="Node000001" title="Constructs a Pin object." alt="" coords="5,29,131,57"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_pin.html#a1574f0490ae4a8ede8317663c105b4bf" title="Allows Connector to access protected members of Pin." alt="" coords="179,29,350,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,41,166,43,160,43,131,46"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="230,28,225,20,229,11,243,5,264,3,288,5,302,14,296,14,286,10,264,8,244,10,233,15,230,20,235,30"/>
+</map>

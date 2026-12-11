@@ -1,0 +1,7 @@
+<map id="Piduino::Max1161x::Info::Info" name="Piduino::Max1161x::Info::Info">
+<area shape="rect" id="Node000001" title="Default constructor for Info." alt="" coords="5,5,159,50"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_i2c_dev_1_1_info.html#af50f8afd6d7db2965dd108b2b15f0cdc" title="Gets information about the default I2C bus on the system." alt="" coords="207,5,361,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,25,194,27,189,28,159,30"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_i2c_dev_1_1_info.html#a7ba9aa7a7c980f0ce475f9a0dfb20fd5" title="Constructs an Info object with the specified bus ID." alt="" coords="409,5,563,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="361,25,396,28,391,28,361,30"/>
+</map>

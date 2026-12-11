@@ -1,0 +1,5 @@
+<map id="Piduino::Pin::modeName" name="Piduino::Pin::modeName">
+<area shape="rect" id="Node000001" title="Returns the name of a specific mode." alt="" coords="5,5,187,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_pin.html#a51b2d0177d37ac9d2b939d5ca437a5ec" title="Returns the current mode of the pin." alt="" coords="235,5,377,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,17,222,19,216,19,187,22"/>
+</map>

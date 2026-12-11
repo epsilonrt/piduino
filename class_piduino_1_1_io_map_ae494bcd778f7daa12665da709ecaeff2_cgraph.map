@@ -1,0 +1,5 @@
+<map id="Piduino::IoMap::openGpioMem" name="Piduino::IoMap::openGpioMem">
+<area shape="rect" id="Node000001" title="Open a GPIO memory mapping for RP1." alt="" coords="5,5,226,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_io_map.html#af4c660932a4c9f7616caaceb150bd72f" title="Size of the mapped area." alt="" coords="274,5,425,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="226,17,261,19,255,19,226,22"/>
+</map>

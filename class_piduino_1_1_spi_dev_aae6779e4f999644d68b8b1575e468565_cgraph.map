@@ -1,0 +1,5 @@
+<map id="Piduino::SpiDev::setSpeedHz" name="Piduino::SpiDev::setSpeedHz">
+<area shape="rect" id="Node000001" title="Modification de la vitesse maximale de transmission en Hz Si la liaison est ouverte les réglages sont..." alt="" coords="5,5,213,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_spi_dev.html#a4bb345b1a5b47e3caf0b732d1597fccc" title="Vitesse maximale de transmission en Hz." alt="" coords="261,5,447,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,17,247,19,242,19,213,22"/>
+</map>

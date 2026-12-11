@@ -18,7 +18,7 @@ var searchData=
   ['m_5freq_15',['m_req',['../class_gpio2_1_1_line.html#a59418c609b07344877a55d2cbeef8f5e',1,'Gpio2::Line']]],
   ['m_5fvalue_16',['m_value',['../struct_piduino_1_1___setpriority.html#ab8990606b47bc3d00540ea3f85b58b4a',1,'Piduino::_Setpriority']]],
   ['manufacturer_17',['manufacturer',['../struct_piduino_1_1_system_1_1_raspian_info_1_1_board_info_field.html#ad9fd97597c882f4c72b023b2566b36cf',1,'Piduino::System::RaspianInfo::BoardInfoField']]],
-  ['maxbuses_18',['maxbuses',['../class_piduino_1_1_i2c_dev_1_1_info.html#ac732441cc9f167d8d656d8aa3c858f94',1,'Piduino::I2cDev::Info::MaxBuses'],['../class_piduino_1_1_spi_dev_1_1_info.html#a4263179acd957de1729487a2692bbc8b',1,'Piduino::SpiDev::Info::MaxBuses']]],
+  ['maxbuses_18',['MaxBuses',['../class_piduino_1_1_i2c_dev_1_1_info.html#ac732441cc9f167d8d656d8aa3c858f94',1,'Piduino::I2cDev::Info::MaxBuses'],['../class_piduino_1_1_spi_dev_1_1_info.html#a4263179acd957de1729487a2692bbc8b',1,'Piduino::SpiDev::Info::MaxBuses']]],
   ['maxcs_19',['MaxCs',['../class_piduino_1_1_spi_dev_1_1_info.html#a4164afb9012c1fe7fa087bc2f98e2bee',1,'Piduino::SpiDev::Info']]],
   ['mcu_20',['mcu',['../class_piduino_1_1_pin_1_1_number.html#a1af9f89587138dfaddfc809a7e6c3aa8',1,'Piduino::Pin::Number']]],
   ['memory_21',['memory',['../struct_piduino_1_1_system_1_1_raspian_info_1_1_board_info_field.html#a56eb9adcf63aa5c9cb5a11d5264e24a3',1,'Piduino::System::RaspianInfo::BoardInfoField']]],

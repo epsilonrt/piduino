@@ -1,5 +1,13 @@
 <map id="Piduino::Flags&lt; EnumType, Underlying &gt;" name="Piduino::Flags&lt; EnumType, Underlying &gt;">
-<area shape="rect" id="Node000001" title="A type&#45;safe flags class for bitwise operations on enum values." alt="" coords="12,5,205,345"/>
-<area shape="rect" id="Node000002" href="$class_piduino_1_1_flags.html" title=" " alt="" coords="5,408,212,733"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,359,111,408,106,408,106,359"/>
+<area shape="rect" id="Node000001" title="A type&#45;safe flags class for bitwise operations on enum values." alt="" coords="435,5,626,385"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_flags.html" title=" " alt="" coords="5,458,196,838"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="420,260,327,328,280,368,237,411,198,460,194,457,233,407,276,364,324,323,424,256"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_flags.html" title=" " alt="" coords="220,458,411,838"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="429,338,391,410,370,460,366,457,386,408,425,342"/>
+<area shape="rect" id="Node000004" href="$class_piduino_1_1_flags.html" title=" " alt="" coords="435,466,626,829"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="531,398,533,468,528,466,529,402"/>
+<area shape="rect" id="Node000005" href="$class_piduino_1_1_flags.html" title=" " alt="" coords="649,466,862,829"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="632,396,668,467,663,466,630,401"/>
+<area shape="rect" id="Node000006" href="$class_piduino_1_1_flags.html" title=" " alt="" coords="886,466,1089,829"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="639,260,759,348,820,400,876,456,889,473,884,472,872,460,817,404,756,352,638,266"/>
 </map>

@@ -1,0 +1,5 @@
+<map id="Piduino::I2cDev::I2cDev" name="Piduino::I2cDev::I2cDev">
+<area shape="rect" id="Node000001" title="Protected constructor for derived classes using the PIMPL pattern." alt="" coords="5,5,180,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_i2c_dev.html#a73ce573776c48e26ff1c117756185787" title="Default constructor that creates an I2cDev object without specifying a bus. The bus must be set later..." alt="" coords="228,5,402,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,17,215,19,209,19,180,22"/>
+</map>

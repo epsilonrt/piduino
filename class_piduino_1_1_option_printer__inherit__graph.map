@@ -1,9 +1,9 @@
 <map id="Piduino::OptionPrinter" name="Piduino::OptionPrinter">
-<area shape="rect" id="Node000001" title="Base class for an OptionPrinter." alt="" coords="298,5,454,111"/>
-<area shape="rect" id="Node000002" href="$class_piduino_1_1_bash_completion_option_printer.html" title="Option printer for bash completion." alt="" coords="5,161,248,281"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="288,119,220,163,217,159,285,115"/>
-<area shape="rect" id="Node000003" href="$class_piduino_1_1_console_option_printer.html" title="Option printer for the console." alt="" coords="272,159,480,284"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="379,124,379,158,373,158,373,124"/>
-<area shape="rect" id="Node000004" href="$class_piduino_1_1_groff_option_printer.html" title="Option printer for man pages." alt="" coords="505,159,693,284"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="460,117,515,156,512,161,457,121"/>
+<area shape="rect" id="Node000001" title="Base class for an OptionPrinter." alt="" coords="296,5,449,122"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_bash_completion_option_printer.html" title="Option printer for bash completion." alt="" coords="5,173,246,307"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="286,126,220,175,217,171,282,129"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_console_option_printer.html" title="Option printer for the console." alt="" coords="270,170,475,310"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="374,135,375,172,370,170,371,139"/>
+<area shape="rect" id="Node000004" href="$class_piduino_1_1_groff_option_printer.html" title="Option printer for man pages." alt="" coords="499,170,684,310"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="456,129,508,171,503,170,455,134"/>
 </map>

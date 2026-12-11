@@ -1,7 +1,7 @@
 <map id="Piduino::Scheduler" name="Piduino::Scheduler">
-<area shape="rect" id="Node000001" title=" " alt="" coords="19,148,177,393"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,36,71"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="20,71,21,97,25,123,27,131,22,133,19,125,15,97,15,71"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="135,5,219,71"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,72,147,133,142,132,163,70"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="22,173,177,446"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,33,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="16,75,19,112,23,148,26,157,20,157,18,150,13,112,16,80"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="139,5,220,78"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,75,152,150,150,158,145,156,147,148,169,80"/>
 </map>

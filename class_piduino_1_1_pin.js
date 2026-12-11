@@ -1,10 +1,10 @@
 var class_piduino_1_1_pin =
 [
-    [ "Descriptor", "class_piduino_1_1_pin_1_1_descriptor.html", "class_piduino_1_1_pin_1_1_descriptor" ],
     [ "Number", "class_piduino_1_1_pin_1_1_number.html", "class_piduino_1_1_pin_1_1_number" ],
+    [ "Descriptor", "class_piduino_1_1_pin_1_1_descriptor.html", "class_piduino_1_1_pin_1_1_descriptor" ],
     [ "SpiCs", "class_piduino_1_1_pin_1_1_spi_cs.html", "class_piduino_1_1_pin_1_1_spi_cs" ],
-    [ "Event", "class_piduino_1_1_pin.html#aef75ff7377e0bb74a79f50abd8a5623e", null ],
-    [ "Isr", "class_piduino_1_1_pin.html#ac3792758fcaebc8440e11bfc9c42018e", null ],
+    [ "Event", "class_piduino_1_1_pin.html#ada1e103dacdf136f6575592686321b51", null ],
+    [ "Isr", "class_piduino_1_1_pin.html#a6d1545ea8232b421220e31dc4ec33d28", null ],
     [ "Edge", "class_piduino_1_1_pin.html#ada02179b6f35c12b628871c6dd99ebce", [
       [ "EdgeNone", "class_piduino_1_1_pin.html#ada02179b6f35c12b628871c6dd99ebcea5630453ae9c4a504f90ad1019662e423", null ],
       [ "EdgeRising", "class_piduino_1_1_pin.html#ada02179b6f35c12b628871c6dd99ebceab306eac7fbd5b8e8431a4b92ab6a801d", null ],

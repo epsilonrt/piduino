@@ -1,3 +1,9 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$structstd_1_1___unique__if_3_01_t_0f_n_0e_4.html" title=" " alt="" coords="5,5,179,31"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,5,119,33"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="167,5,285,33"/>
+<area shape="poly" id="edge31_Node000000_Node000001" title=" " alt="" coords="134,17,169,19,164,19,134,22"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="333,5,496,33"/>
+<area shape="poly" id="edge32_Node000001_Node000002" title=" " alt="" coords="301,17,335,19,330,19,301,22"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1invalid__option.html" title=" " alt="" coords="544,5,714,33"/>
+<area shape="poly" id="edge33_Node000002_Node000003" title=" " alt="" coords="512,17,546,19,541,19,512,22"/>
 </map>

@@ -1,22 +1,22 @@
 <map id="Piduino::ConfigFile::parseLine" name="Piduino::ConfigFile::parseLine">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,131,148,171"/>
-<area shape="rect" id="Node000002" href="$class_piduino_1_1_config_file.html#acdff7e5c099b7e1db99d4e024bcbf380" title=" " alt="" coords="196,99,339,139"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,136,182,130,183,136,148,141"/>
-<area shape="rect" id="Node000009" href="$class_piduino_1_1_config_file.html#a62a5198a69888be75605eb9735da572a" title=" " alt="" coords="196,163,339,203"/>
-<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="148,160,183,166,182,171,148,165"/>
-<area shape="rect" id="Node000003" href="$class_piduino_1_1_config_file.html#a8e0df84ffbd126c5e1e9e272685e2400" title=" " alt="" coords="387,5,529,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="305,96,385,55,398,49,401,54,388,60,307,101"/>
-<area shape="rect" id="Node000005" href="$class_piduino_1_1_config_file.html#a1dfffafd7e410eba8d117a923a98f9c4" title=" " alt="" coords="387,69,529,109"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="338,105,373,100,374,105,339,110"/>
-<area shape="rect" id="Node000006" href="$class_piduino_1_1_config_file.html#a8feaf8f16edf2e5f4c000299a4b2ab8f" title=" " alt="" coords="577,120,720,160"/>
-<area shape="poly" id="edge10_Node000002_Node000006" title=" " alt="" coords="339,120,563,133,563,138,339,125"/>
-<area shape="rect" id="Node000007" href="$class_piduino_1_1_config_file.html#ac1bbcae904476467a2fe560475d46f03" title=" " alt="" coords="801,177,944,217"/>
-<area shape="poly" id="edge9_Node000002_Node000007" title=" " alt="" coords="339,130,451,150,578,169,788,189,787,195,577,175,450,155,338,135"/>
-<area shape="rect" id="Node000004" href="$class_piduino_1_1_config_file.html#aa5bdde30b71979f7feef9c4a72b54bd6" title=" " alt="" coords="577,31,720,71"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="530,32,564,37,564,42,529,37"/>
-<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="529,72,563,65,564,70,530,78"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="530,106,565,115,564,120,529,111"/>
-<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="721,156,789,173,787,178,719,161"/>
-<area shape="rect" id="Node000008" href="$class_piduino_1_1_convert.html#a9e64d6f6b6442885a4b070a71ca2d6ec" title=" " alt="" coords="768,127,977,153"/>
-<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="720,137,754,137,754,143,720,143"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,140,147,185"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_config_file.html#acdff7e5c099b7e1db99d4e024bcbf380" title=" " alt="" coords="195,105,336,150"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,147,182,142,177,144,148,152"/>
+<area shape="rect" id="Node000009" href="$class_piduino_1_1_config_file.html#a62a5198a69888be75605eb9735da572a" title=" " alt="" coords="195,175,336,219"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="147,173,182,181,177,182,147,178"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_config_file.html#a8e0df84ffbd126c5e1e9e272685e2400" title=" " alt="" coords="384,5,525,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="305,102,383,60,391,59,396,56,385,65,308,107"/>
+<area shape="rect" id="Node000005" href="$class_piduino_1_1_config_file.html#a1dfffafd7e410eba8d117a923a98f9c4" title=" " alt="" coords="384,75,525,119"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="336,114,372,110,366,112,337,119"/>
+<area shape="rect" id="Node000006" href="$class_piduino_1_1_config_file.html#a8feaf8f16edf2e5f4c000299a4b2ab8f" title=" " alt="" coords="573,125,715,170"/>
+<area shape="poly" id="edge10_Node000002_Node000006" title=" " alt="" coords="336,129,561,142,556,144,337,134"/>
+<area shape="rect" id="Node000007" href="$class_piduino_1_1_config_file.html#ac1bbcae904476467a2fe560475d46f03" title=" " alt="" coords="796,185,938,230"/>
+<area shape="poly" id="edge9_Node000002_Node000007" title=" " alt="" coords="337,139,448,160,574,180,783,202,778,202,573,185,447,165,336,145"/>
+<area shape="rect" id="Node000004" href="$class_piduino_1_1_config_file.html#aa5bdde30b71979f7feef9c4a72b54bd6" title=" " alt="" coords="573,31,715,75"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="525,34,561,41,555,42,526,40"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="525,78,561,72,556,74,526,83"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="526,113,561,125,556,125,525,119"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="715,164,783,185,778,184,715,169"/>
+<area shape="rect" id="Node000008" href="$class_piduino_1_1_convert.html#a9e64d6f6b6442885a4b070a71ca2d6ec" title=" " alt="" coords="763,134,971,162"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="715,145,750,148,744,148,715,150"/>
 </map>

@@ -1,7 +1,7 @@
 var class_piduino_1_1_system =
 [
-    [ "ArmbianInfo", "class_piduino_1_1_system_1_1_armbian_info.html", "class_piduino_1_1_system_1_1_armbian_info" ],
     [ "ArmCore", "class_piduino_1_1_system_1_1_arm_core.html", "class_piduino_1_1_system_1_1_arm_core" ],
+    [ "ArmbianInfo", "class_piduino_1_1_system_1_1_armbian_info.html", "class_piduino_1_1_system_1_1_armbian_info" ],
     [ "RaspianInfo", "class_piduino_1_1_system_1_1_raspian_info.html", "class_piduino_1_1_system_1_1_raspian_info" ],
     [ "System", "class_piduino_1_1_system.html#a14b6211a227c9b1fe026af9993e63aaa", null ],
     [ "~System", "class_piduino_1_1_system.html#a8978ea7d26d0ca53fb6307945cccdbf5", null ],

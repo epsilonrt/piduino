@@ -1,3 +1,31 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$class_piduino_1_1_i2c_dev_1_1_info.html" title="Information class for I2C bus configuration and management." alt="" coords="5,5,160,31"/>
+<area shape="rect" id="Node000000" href="$class_piduino_1_1_io_device.html" title="Abstract base class for input/output devices." alt="" coords="5,227,140,254"/>
+<area shape="rect" id="Node000001" href="$class_piduino_1_1_converter.html" title="The Converter class provides an interface for analog&#45;to&#45;digital and digital&#45;to&#45;analog converters." alt="" coords="190,148,331,176"/>
+<area shape="poly" id="edge10_Node000000_Node000001" title=" " alt="" coords="116,217,187,186,221,175,217,178,189,191,119,222"/>
+<area shape="rect" id="Node000008" href="$class_piduino_1_1_file_device.html" title="Provides an interface for reading from and writing to files." alt="" coords="188,200,333,228"/>
+<area shape="poly" id="edge17_Node000000_Node000008" title=" " alt="" coords="154,226,190,223,185,225,156,231"/>
+<area shape="rect" id="Node000013" href="$class_piduino_1_1_i2c_dev.html" title="I2C device interface for communicating with I2C peripheral devices." alt="" coords="199,252,322,280"/>
+<area shape="poly" id="edge21_Node000000_Node000013" title=" " alt="" coords="155,249,201,257,196,259,156,254"/>
+<area shape="rect" id="Node000014" href="$class_piduino_1_1_spi_dev.html" title=" " alt="" coords="199,304,322,332"/>
+<area shape="poly" id="edge22_Node000000_Node000014" title=" " alt="" coords="119,259,189,289,222,303,217,304,187,294,118,264"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_gpio_pwm.html" title="Provides PWM (Pulse Width Modulation) control for a GPIO pin." alt="" coords="385,5,524,33"/>
+<area shape="poly" id="edge11_Node000001_Node000002" title=" " alt="" coords="281,134,324,88,380,44,407,32,403,35,382,48,327,92,285,138"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_max1161x.html" title="Class for the MAX11612 to MAX11617 series of analog&#45;to&#45;digital converters." alt="" coords="382,57,527,85"/>
+<area shape="poly" id="edge12_Node000001_Node000003" title=" " alt="" coords="297,138,380,95,414,84,409,87,382,100,300,143"/>
+<area shape="rect" id="Node000004" href="$class_piduino_1_1_max7311.html" title="I2C GPIO expander controller for the MAX7311 device." alt="" coords="386,109,523,137"/>
+<area shape="poly" id="edge13_Node000001_Node000004" title=" " alt="" coords="345,142,388,136,383,138,347,147"/>
+<area shape="rect" id="Node000005" href="$class_piduino_1_1_mcp4725.html" title="Class for the MCP4725 series of digital&#45;to&#45;analog converters." alt="" coords="386,161,523,189"/>
+<area shape="poly" id="edge14_Node000001_Node000005" title=" " alt="" coords="346,165,388,170,383,171,347,170"/>
+<area shape="rect" id="Node000006" href="$class_piduino_1_1_mcp4728.html" title="Class for the MCP4728 series of digital&#45;to&#45;analog converters." alt="" coords="386,213,523,241"/>
+<area shape="poly" id="edge15_Node000001_Node000006" title=" " alt="" coords="319,179,414,212,408,213,319,184"/>
+<area shape="rect" id="Node000007" href="$class_piduino_1_1_soc_pwm.html" title=" " alt="" coords="388,265,521,293"/>
+<area shape="poly" id="edge16_Node000001_Node000007" title=" " alt="" coords="325,181,335,186,351,203,359,219,368,235,383,250,405,265,400,265,379,255,363,238,355,222,346,206,331,191,325,186"/>
+<area shape="rect" id="Node000009" href="$class_piduino_1_1_file_stream.html" title="Provides an interface for reading from and writing to files with stream." alt="" coords="381,331,528,358"/>
+<area shape="poly" id="edge18_Node000008_Node000009" title=" " alt="" coords="325,233,335,238,351,255,360,270,368,286,383,302,423,330,418,330,379,307,364,289,355,273,347,258,331,243,325,238"/>
+<area shape="rect" id="Node000010" href="$class_piduino_1_1_terminal.html" title="Provides an interface for reading from and writing to terminals (tty)." alt="" coords="576,331,710,358"/>
+<area shape="poly" id="edge19_Node000009_Node000010" title=" " alt="" coords="544,342,578,344,573,345,544,347"/>
+<area shape="rect" id="Node000011" href="$class_piduino_1_1_serial_port.html" title="Provides functions to access serial ports." alt="" coords="758,331,898,358"/>
+<area shape="poly" id="edge20_Node000010_Node000011" title=" " alt="" coords="725,342,760,344,754,345,725,347"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="207,356,314,384"/>
+<area shape="poly" id="edge23_Node000012_Node000009" title=" " alt="" coords="329,358,378,354,383,354,330,364"/>
 </map>

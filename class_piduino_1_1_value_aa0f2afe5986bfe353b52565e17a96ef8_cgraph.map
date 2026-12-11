@@ -1,0 +1,12 @@
+<map id="Piduino::Value::clear" name="Piduino::Value::clear">
+<area shape="rect" id="Node000001" title="Clear the internal data structure." alt="" coords="5,31,159,58"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_value.html#a0cb70c5b5bdf100c63e82a34ddec789e" title=" " alt="" coords="207,22,373,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,42,194,44,188,45,159,47"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_value.html#a32e6846779e4556b930382b4e5b358c7" title=" " alt="" coords="626,5,786,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="373,37,613,25,608,25,374,42"/>
+<area shape="rect" id="Node000004" href="$class_piduino_1_1_value.html#a6fd9e86167312881336e681d79918749" title=" " alt="" coords="421,56,578,84"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="374,52,408,59,403,58,374,57"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="558,53,629,38,635,37,559,58"/>
+<area shape="rect" id="Node000005" href="$class_piduino_1_1_value.html#aac415a179998ab02eee8c9240ced59ba" title=" " alt="" coords="627,57,785,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="579,68,615,71,609,71,579,73"/>
+</map>

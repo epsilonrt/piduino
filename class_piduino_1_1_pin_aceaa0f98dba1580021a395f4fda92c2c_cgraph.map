@@ -1,0 +1,5 @@
+<map id="Piduino::Pin::setDrive" name="Piduino::Pin::setDrive">
+<area shape="rect" id="Node000001" title="Sets the drive strength of the pin." alt="" coords="5,5,166,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_pin.html#a2cba5ef91781b5bb89314a43c278b65b" title="Returns the drive strength of the pin." alt="" coords="214,5,352,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="166,17,200,19,195,19,166,22"/>
+</map>

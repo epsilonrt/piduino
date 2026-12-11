@@ -1,0 +1,5 @@
+<map id="Piduino::SpiDev::setBitOrder" name="Piduino::SpiDev::setBitOrder">
+<area shape="rect" id="Node000001" title="Modification de l&#39;ordre de transmission des bits MsbFirst ou LsbFirst Si la liaison est ouverte les r..." alt="" coords="5,5,210,33"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_spi_dev.html#abc1dfb3b95d41c20e2ed8ec593a84e68" title="Ordre de transmission des bits MsbFirst ou LsbFirst." alt="" coords="258,5,441,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,17,244,19,239,19,210,22"/>
+</map>

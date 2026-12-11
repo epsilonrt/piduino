@@ -12,12 +12,14 @@ var searchData=
   ['bcm2708_9',['Bcm2708',['../class_piduino_1_1_so_c.html#adcccd8effa15eb47383bf48be823c13daf74affdbbd5f90d00e6cc7bc98295e67',1,'Piduino::SoC']]],
   ['bcm2709_10',['Bcm2709',['../class_piduino_1_1_so_c.html#adcccd8effa15eb47383bf48be823c13da0b8eb7d71f18b08e076a3dfbae6e1706',1,'Piduino::SoC']]],
   ['bcm2710_11',['Bcm2710',['../class_piduino_1_1_so_c.html#adcccd8effa15eb47383bf48be823c13da42fbe963d214de5423ee1eee5194c4eb',1,'Piduino::SoC']]],
-  ['bcm2711_12',['bcm2711',['../class_piduino_1_1_so_c.html#adcccd8effa15eb47383bf48be823c13da121b04a55c1570f299111c2a0892b595',1,'Piduino::SoC::Bcm2711'],['../class_piduino_1_1_system_1_1_raspian_info.html#a999f392cd9e28a42e4a5312f0cbb153ea9fb90b8ab653251572820d445f4d5676',1,'Piduino::System::RaspianInfo::BCM2711']]],
-  ['bcm2712_13',['bcm2712',['../class_piduino_1_1_system_1_1_raspian_info.html#a999f392cd9e28a42e4a5312f0cbb153ea23bf0296622ad9119d3167390135bed8',1,'Piduino::System::RaspianInfo::BCM2712'],['../class_piduino_1_1_so_c.html#adcccd8effa15eb47383bf48be823c13daead6fd216a30b00f62b6af3012a42eb0',1,'Piduino::SoC::Bcm2712']]],
-  ['bcm2835_14',['BCM2835',['../class_piduino_1_1_system_1_1_raspian_info.html#a999f392cd9e28a42e4a5312f0cbb153eac4233428e5e504134b8e0807229419c2',1,'Piduino::System::RaspianInfo']]],
-  ['bcm2836_15',['BCM2836',['../class_piduino_1_1_system_1_1_raspian_info.html#a999f392cd9e28a42e4a5312f0cbb153eaf0efc146e15d6ab303d38f186c1b66dc',1,'Piduino::System::RaspianInfo']]],
-  ['bcm2837_16',['BCM2837',['../class_piduino_1_1_system_1_1_raspian_info.html#a999f392cd9e28a42e4a5312f0cbb153eae84a821a598d5aad35f4391e4ff29ba5',1,'Piduino::System::RaspianInfo']]],
-  ['binary_17',['Binary',['../class_piduino_1_1_io_device.html#a0293f2e9db1a34f7ac9e8e36f6782bb3ad4abf3f3356607f726721e2e1c7d57ed',1,'Piduino::IoDevice']]],
-  ['broadcom_18',['Broadcom',['../class_piduino_1_1_manufacturer.html#ace9d3ff495658651889913ac3f7aad4baf66fc2ab58fbbe89c29ad9f65b935ad3',1,'Piduino::Manufacturer']]],
-  ['broadcombcm2835_19',['BroadcomBcm2835',['../class_piduino_1_1_so_c_1_1_family.html#ac527ffcd7a9cfdbd46a62b776e19e686aba210ba9881a87088d20df1faa6f430d',1,'Piduino::SoC::Family']]]
+  ['bcm2711_12',['BCM2711',['../class_piduino_1_1_system_1_1_raspian_info.html#a999f392cd9e28a42e4a5312f0cbb153ea9fb90b8ab653251572820d445f4d5676',1,'Piduino::System::RaspianInfo']]],
+  ['bcm2711_13',['Bcm2711',['../class_piduino_1_1_so_c.html#adcccd8effa15eb47383bf48be823c13da121b04a55c1570f299111c2a0892b595',1,'Piduino::SoC']]],
+  ['bcm2712_14',['BCM2712',['../class_piduino_1_1_system_1_1_raspian_info.html#a999f392cd9e28a42e4a5312f0cbb153ea23bf0296622ad9119d3167390135bed8',1,'Piduino::System::RaspianInfo']]],
+  ['bcm2712_15',['Bcm2712',['../class_piduino_1_1_so_c.html#adcccd8effa15eb47383bf48be823c13daead6fd216a30b00f62b6af3012a42eb0',1,'Piduino::SoC']]],
+  ['bcm2835_16',['BCM2835',['../class_piduino_1_1_system_1_1_raspian_info.html#a999f392cd9e28a42e4a5312f0cbb153eac4233428e5e504134b8e0807229419c2',1,'Piduino::System::RaspianInfo']]],
+  ['bcm2836_17',['BCM2836',['../class_piduino_1_1_system_1_1_raspian_info.html#a999f392cd9e28a42e4a5312f0cbb153eaf0efc146e15d6ab303d38f186c1b66dc',1,'Piduino::System::RaspianInfo']]],
+  ['bcm2837_18',['BCM2837',['../class_piduino_1_1_system_1_1_raspian_info.html#a999f392cd9e28a42e4a5312f0cbb153eae84a821a598d5aad35f4391e4ff29ba5',1,'Piduino::System::RaspianInfo']]],
+  ['binary_19',['Binary',['../class_piduino_1_1_io_device.html#a0293f2e9db1a34f7ac9e8e36f6782bb3ad4abf3f3356607f726721e2e1c7d57ed',1,'Piduino::IoDevice']]],
+  ['broadcom_20',['Broadcom',['../class_piduino_1_1_manufacturer.html#ace9d3ff495658651889913ac3f7aad4baf66fc2ab58fbbe89c29ad9f65b935ad3',1,'Piduino::Manufacturer']]],
+  ['broadcombcm2835_21',['BroadcomBcm2835',['../class_piduino_1_1_so_c_1_1_family.html#ac527ffcd7a9cfdbd46a62b776e19e686aba210ba9881a87088d20df1faa6f430d',1,'Piduino::SoC::Family']]]
 ];

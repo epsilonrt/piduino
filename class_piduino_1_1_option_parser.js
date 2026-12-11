@@ -2,8 +2,8 @@ var class_piduino_1_1_option_parser =
 [
     [ "OptionParser", "class_piduino_1_1_option_parser.html#adfe2cfda076ce49412a68a54d07e1c22", null ],
     [ "~OptionParser", "class_piduino_1_1_option_parser.html#a2d9b647a5d702ff8fdfc051a7ec0128a", null ],
-    [ "add", "class_piduino_1_1_option_parser.html#a28dd6689e6905d29d3d4e1578ea6d751", null ],
     [ "add", "class_piduino_1_1_option_parser.html#afd1ba9ff591f58e1e31feb3a6db2987d", null ],
+    [ "add", "class_piduino_1_1_option_parser.html#a28dd6689e6905d29d3d4e1578ea6d751", null ],
     [ "description", "class_piduino_1_1_option_parser.html#a3e7a4898defde8defec590983afc6c9a", null ],
     [ "find_option", "class_piduino_1_1_option_parser.html#acce251983b7db600af31b1b633053465", null ],
     [ "find_option", "class_piduino_1_1_option_parser.html#a188665ceb5565f15543d96e71646d9ee", null ],

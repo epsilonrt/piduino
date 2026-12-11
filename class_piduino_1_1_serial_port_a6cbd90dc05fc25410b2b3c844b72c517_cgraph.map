@@ -1,0 +1,5 @@
+<map id="Piduino::SerialPort::setFlowControl" name="Piduino::SerialPort::setFlowControl">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,146,50"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_serial_port.html#a7e078ec7300199445d8185ff5ff93ac7" title="the desired flow control mode" alt="" coords="194,5,334,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,25,181,27,176,28,146,30"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="Piduino::Converter::factory" name="Piduino::Converter::factory">
+<area shape="rect" id="Node000001" title="Creates a converter instance from device name." alt="" coords="5,40,147,85"/>
+<area shape="rect" id="Node000002" href="$class_piduino_1_1_converter.html#a31e5b20e06470384ba52254ddfe28caf" title="Constructs a Converter object." alt="" coords="195,5,336,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,47,182,42,177,44,148,52"/>
+<area shape="rect" id="Node000003" href="$class_piduino_1_1_converter.html#ad3f0be44d01b6336991805ec4b7ac767" title="Returns the device name associated with the converter." alt="" coords="195,75,336,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,73,182,81,177,82,147,78"/>
+</map>
