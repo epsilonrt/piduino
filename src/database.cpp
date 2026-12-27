@@ -504,15 +504,17 @@ namespace Piduino {
     }
     else {
 
-      // Raspberry Pi Legacy
-      if ( (system.revision() > 0) &&
-           ( (system.hardware() == "BCM2708") || (system.hardware() == "BCM2709") ||
-             (system.hardware() == "BCM2710") || (system.hardware() == "BCM2711") ||
-             (system.hardware() == "BCM2835") || (system.hardware() == "BCM2836") ||
-             (system.hardware() == "BCM2837") || (system.hardware() == "BCM2838"))) {
+      // Raspberry Pi with an old-style revision code (Pi 1 and Compute Module 1).
+      // hardware() is the model given by the device tree ("Raspberry Pi Model B Rev 2"),
+      // or, without device tree, the Hardware field of /proc/cpuinfo in lowercase.
+      const std::string &hardware = system.hardware();
 
-        // Revision from /proc/cpuinfo found...
-        return selectWhereRevision (system.revision());
+      if ( (system.revision() > 0) &&
+           ( (hardware.find ("Raspberry Pi") == 0) ||
+             (hardware.find ("bcm27") == 0) || (hardware.find ("bcm28") == 0))) {
+
+        // The upper bits are not part of the code (0x1000000: warranty bit)
+        return selectWhereRevision (system.revision() & 0xFFFFFF);
       }
     }
     return false;

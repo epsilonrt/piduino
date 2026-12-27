@@ -18,7 +18,8 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  # Build the Debian packages (one per CPack component) in a Debian bookworm container.
+  # Build the Debian packages (one per CPack component) in a bookworm container: Debian for
+  # arm64, Raspbian for armhf, whose packages run on every Raspberry Pi (ARMv6 or later).
   # Both architectures run natively on a GitHub-hosted arm64 runner (armhf as a 32-bit
   # container, no emulation); "linux32" makes uname report a 32-bit ARM machine as on a
   # 32-bit Pi (QEMU is used instead on the runners that do not run 32-bit ARM natively).
@@ -35,7 +36,7 @@ jobs:
             prefix: ""
           - arch: armhf
             runner: ubuntu-24.04-arm
-            platform: linux/arm/v7
+            platform: linux/arm/v6
             prefix: linux32
 
     steps:
@@ -60,7 +61,7 @@ jobs:
       id: arm32
       if: matrix.arch == 'armhf'
       run: |
-        if docker run --rm --platform linux/arm/v7 busybox true; then
+        if docker run --rm --platform linux/arm/v6 busybox true; then
           echo "native=true" >> "$GITHUB_OUTPUT"
         else
           echo "32-bit ARM code does not run natively on this runner, QEMU is used"
@@ -136,6 +137,18 @@ jobs:
           if [ "$(dpkg-deb -f "$f" Architecture)" != "$ARCH" ]; then
             echo "Error: $f is not an $ARCH package" >&2
             exit 1
+          fi
+          # The armhf binaries must run on ARMv6 (Raspberry Pi 1 and Zero)
+          if [ "$ARCH" = armhf ]; then
+            tmp=$(mktemp -d)
+            dpkg-deb -x "$f" "$tmp"
+            while read -r -d '' bin; do
+              cpu=$(readelf -A "$bin" 2>/dev/null | sed -n 's/.*Tag_CPU_arch: //p' | sort -u | tr '\n' ' ')
+              case "$cpu" in
+                ""|"v6 ") ;;
+                *) echo "Error: ${bin#"$tmp"} in $f is built for ARM $cpu" >&2; exit 1 ;;
+              esac
+            done < <(find "$tmp" -type f -print0)
           fi
         done
         # A release tag vX.Y.Z must give a package version X.Y.Z

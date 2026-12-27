@@ -19,7 +19,8 @@ concurrency:
 
 jobs:
   # piduino only builds on ARM (Raspberry Pi and similar boards), so there is no x86 build.
-  # The build runs in a Debian bookworm container (same base as Raspberry Pi OS):
+  # The build runs in a bookworm container, Debian for arm64 and Raspbian for armhf
+  # (same base as Raspberry Pi OS, whose 32-bit version runs on every Raspberry Pi):
   # - arm64 runs natively on a GitHub-hosted arm64 runner,
   # - armhf also runs natively on the same arm64 runner (32-bit containers, no emulation);
   #   "linux32" makes uname report a 32-bit ARM machine as on a 32-bit Pi
@@ -39,7 +40,7 @@ jobs:
             prefix: ""
           - arch: armhf
             runner: ubuntu-24.04-arm
-            platform: linux/arm/v7
+            platform: linux/arm/v6
             prefix: linux32
 
     steps:
@@ -58,7 +59,7 @@ jobs:
       id: arm32
       if: matrix.arch == 'armhf'
       run: |
-        if docker run --rm --platform linux/arm/v7 busybox true; then
+        if docker run --rm --platform linux/arm/v6 busybox true; then
           echo "native=true" >> "$GITHUB_OUTPUT"
         else
           echo "32-bit ARM code does not run natively on this runner, QEMU is used"
