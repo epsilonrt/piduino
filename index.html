@@ -111,8 +111,8 @@ Abstract</h1>
 <p>To learn more about PiDuino, you can follow the <a href="https://github.com/epsilonrt/piduino/wiki">Wiki</a>, but if you're in a hurry, let's go to the quick start version...</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
 Quickstart guide</h1>
-<p>The fastest and safest way to install piduino on Raspberry Pi OS or Armbian is to use the APT repository from <a href="http://apt.piduino.org">piduino.org</a>, so you should do the following : </p><pre class="fragment">wget -O- http://www.piduino.org/piduino-key.asc | sudo gpg --dearmor --yes --output /usr/share/keyrings/piduino-archive-keyring.gpg
-echo "deb [signed-by=/usr/share/keyrings/piduino-archive-keyring.gpg] http://apt.piduino.org $(lsb_release -c -s) piduino" | sudo tee /etc/apt/sources.list.d/piduino.list
+<p>The fastest and safest way to install piduino on Raspberry Pi OS or Armbian is to use the APT repository from <a href="http://apt.epsilonrt.fr">epsilonrt.fr</a>, so you should do the following : </p><pre class="fragment">wget -O- https://apt.epsilonrt.fr/piduino-key.asc | sudo gpg --dearmor --yes --output /usr/share/keyrings/piduino-archive-keyring.gpg
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/piduino-archive-keyring.gpg] http://apt.epsilonrt.fr $(lsb_release -c -s) piduino" | sudo tee /etc/apt/sources.list.d/piduino.list
 sudo apt update
 sudo apt install libpiduino-dev piduino-utils
 </pre><p>This repository provides <a class="el" href="namespace_piduino.html" title="Global namespace for Piduino.">Piduino</a> packages for <span class="tt">armhf</span> and <span class="tt">arm64</span> architectures for <span class="tt">bookworm</span> and <span class="tt">trixie</span> distributions. <br  />
