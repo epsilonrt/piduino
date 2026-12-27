@@ -312,6 +312,9 @@ if(CPACK_GENERATOR STREQUAL "DEB")
   set(CPACK_COMPONENT_LIB_DESCRIPTION "${CPACK_DEBIAN_LIB_PACKAGE_NAME} - ${PROJECT_DESCRIPTION} (library)\n${PROJECT_DESCRIPTION_TEXT}\n  This package provides the shared libriairie itself.")
   set(CPACK_DEBIAN_LIB_FILE_NAME "lib${PROJECT_NAME}_${CPACK_PACKAGE_VERSION}_${CPACK_DEBIAN_PACKAGE_ARCHITECTURE}.deb")
   set(CPACK_DEBIAN_LIB_PACKAGE_DEPENDS "libcppdb0,libcppdb-sqlite3-0,libcppdb-mysql0,libcppdb-odbc0,libcppdb-postgresql0,libudev1")
+  # Keeps the signing key of the APT repository up to date. Not a dependency: the
+  # package must stay installable without this repository.
+  set(CPACK_DEBIAN_LIB_PACKAGE_RECOMMENDS "piduino-archive-keyring")
   set(CPACK_DEBIAN_LIB_PACKAGE_SECTION "libs")
   set(CPACK_DEBIAN_LIB_PACKAGE_CONTROL_EXTRA "${PREINST_FILE};${POSTINST_FILE};${PRERM_FILE};${POSTRM_FILE}")
 
