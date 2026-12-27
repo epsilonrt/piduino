@@ -1,5 +1,7 @@
-# Dockerfile to build CMake project on armhf with a raspios image
-ARG BASE_IMAGE=arm32v7/debian:bookworm
+# Dockerfile to build CMake project on armhf with a Raspbian bookworm image: Debian armhf
+# requires ARMv7, Raspbian makes ARMv6 binaries, which run on every Raspberry Pi, Pi 1 and
+# Zero included. Built by the workflow 'Raspbian build image' of epsilonrt/apt-repo.
+ARG BASE_IMAGE=ghcr.io/epsilonrt/raspbian-build@sha256:9c1fb297a59355f6b8af964c0547e25f57b943ff72695b27c3ebe2399b18571f
 FROM ${BASE_IMAGE}
 
 # Install required dependencies for CMake and build
