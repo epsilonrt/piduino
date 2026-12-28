@@ -43,7 +43,8 @@ repository from [epsilonrt.fr](http://apt.epsilonrt.fr), so you should do the fo
     sudo apt update
     sudo apt install libpiduino-dev piduino-utils
 
-This repository provides Piduino packages for `armhf` and `arm64` architectures for `bookworm` and `trixie` distributions.  
+This repository provides Piduino packages for Debian and Raspberry Pi OS: `arm64` on `bookworm` and `trixie`, 
+`armhf` on `bookworm` only (all Raspberry Pi models, including Pi 1 and Zero).  
 
 If you want to build from sources, you can follow the 
 [Wiki](https://github.com/epsilonrt/piduino/wiki/Build-from-source).
