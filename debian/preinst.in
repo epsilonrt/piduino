@@ -15,7 +15,12 @@ case "$1" in
         
         # echo "Checking if file '$PIDUINO_CONF_FILE' exists..."
         if [ -e "$PIDUINO_CONF_FILE" ]; then
-            read -p "File '$PIDUINO_CONF_FILE' exists. Overwrite? (y/N): " answer
+            # Ask only when somebody can answer, keep the current file otherwise:
+            # a failed read would abort an unattended upgrade.
+            answer=N
+            if [ -t 0 ] && [ "$DEBIAN_FRONTEND" != "noninteractive" ]; then
+                read -p "File '$PIDUINO_CONF_FILE' exists. Overwrite? (y/N): " answer || answer=N
+            fi
             case "$answer" in
                 [Yy]* )
                     cp -f "$PIDUINO_CONF_FILE" "$PIDUINO_CONF_FILE".dpkg-old && echo "File '$PIDUINO_CONF_FILE' has been backed up as '$PIDUINO_CONF_FILE.dpkg-old'."
